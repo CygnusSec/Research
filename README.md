@@ -1,4 +1,4 @@
-# Research — Hướng dẫn sử dụng từ A đến Z
+# Research — Hướng dẫn sử dụng
 
 Kho nghiên cứu cá nhân, dùng chung cho mọi đề tài: tài liệu, ghi chú, ma trận tổng hợp, mạng tri thức, thực nghiệm.
 
