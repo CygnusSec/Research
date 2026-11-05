@@ -1,0 +1,75 @@
+ĐÃ TẢI: 14/41
+
+  [02] 01_TongQuan_Survey/02_Garcia_2021_Tutorial-5G-NR-V2X.pdf
+  [08] 03_LapLich_SPS_ReEvaluation/08_MolinaGalan_2026_Selective-ReEvaluation.pdf
+  [10] 04_AoI_DoTuoiThongTin/10_Rolich_2024_AoI-Persistence-Propagation.pdf
+  [11] 04_AoI_DoTuoiThongTin/11_Dayal_2023_Adaptive-RRI.pdf
+  [12] 04_AoI_DoTuoiThongTin/12_Xu_2026_Velocity-Adaptive-AoI.pdf
+  [18] 05_CaiTien_CapPhatTaiNguyen/18_Bazzi_2026_Repetitions-SIC.pdf
+  [27] 06_TieuChuan_3GPP_ETSI/27_3GPP_2021_TS38214-v16.6.0.pdf
+  [28] 06_TieuChuan_3GPP_ETSI/28_3GPP_2021_TS38321-v16.6.0.pdf
+  [29] 06_TieuChuan_3GPP_ETSI/29_3GPP_2021_TS38331-v16.6.0.pdf
+  [30] 06_TieuChuan_3GPP_ETSI/30_3GPP_2019_TR37885-v15.3.0.zip
+  [32] 07_PhuongPhapLuan_ThongKe/32_Morris_2019_Simulation-Studies.pdf
+  [35] 06_TieuChuan_3GPP_ETSI/35_ETSI_2019_EN302637-2-CAM-v1.4.1.pdf
+  [38] 04_AoI_DoTuoiThongTin/38_AbdelAziz_2018_URLLC-AoI-Tail.pdf
+  [39] 04_AoI_DoTuoiThongTin/39_Bezmenov_2026_AoI-SPS.pdf
+
+CẦN TẢI TAY: 27
+(Tải về, đổi tên theo cột 'Tên file' và đặt vào đúng thư mục)
+
+  [01] 02_MoPhong_DanhGiaHieuNang/01_Ali_2021_NR-V2X-Mode2-Overview.pdf
+       Link: https://doi.org/10.1109/ACCESS.2021.3090855
+  [03] 02_MoPhong_DanhGiaHieuNang/03_Todisco_2021_Mode2-OpenSource-Simulator.pdf
+       Link: https://doi.org/10.1109/ACCESS.2021.3121151
+  [04] 02_MoPhong_DanhGiaHieuNang/04_Gonzalez_2023_Mode2-Optimal-Management.pdf
+       Link: https://doi.org/10.1109/ACCESS.2023.3333680
+  [05] 02_MoPhong_DanhGiaHieuNang/05_Lusvarghi_2024_Link-Level-Sidelink.pdf
+       Link: https://doi.org/10.1109/JIOT.2024.3402551
+  [06] 03_LapLich_SPS_ReEvaluation/06_Lusvarghi_2023_SPS-vs-Dynamic.pdf
+       Link: https://doi.org/10.1016/j.vehcom.2023.100628
+  [07] 03_LapLich_SPS_ReEvaluation/07_MolinaGalan_2024_ReEvaluation.pdf
+       Link: https://doi.org/10.1109/TVT.2023.3318235
+  [09] 03_LapLich_SPS_ReEvaluation/09_Rolich_2025_Rethinking-Persistent-Scheduling.pdf
+       Link: https://doi.org/10.1109/ACCESS.2025.3611486
+  [13] 05_CaiTien_CapPhatTaiNguyen/13_Yin_2024_Reuse-Distance.pdf
+       Link: https://doi.org/10.3390/s24010253
+  [14] 02_MoPhong_DanhGiaHieuNang/14_Elsharief_2025_Mode2-Analytical.pdf
+       Link: https://doi.org/10.1109/ACCESS.2025.3596946
+  [15] 05_CaiTien_CapPhatTaiNguyen/15_Tabassum_2025_Collision-Probabilities.pdf
+       Link: https://doi.org/10.3390/electronics14040751
+  [16] 02_MoPhong_DanhGiaHieuNang/16_Rehman_2023_Multiple-Access-Interference.pdf
+       Link: https://doi.org/10.3390/s23104901
+  [17] 05_CaiTien_CapPhatTaiNguyen/17_Todisco_2024_Full-Duplex-Collision.pdf
+       Link: https://doi.org/10.1016/j.comnet.2024.110763
+  [19] 05_CaiTien_CapPhatTaiNguyen/19_Elsharief_2026_CRSE.pdf
+       Link: https://doi.org/10.1109/OJITS.2026.3671296
+  [20] 02_MoPhong_DanhGiaHieuNang/20_Guerra_2025_Coexisting-Traffic.pdf
+       Link: https://doi.org/10.1109/ACCESS.2025.3590868
+  [21] 05_CaiTien_CapPhatTaiNguyen/21_Srivastava_2023_HighFreq-Power-Control.pdf
+       Link: https://doi.org/10.1109/ACCESS.2023.3295822
+  [22] 05_CaiTien_CapPhatTaiNguyen/22_Fu_2024_Multi-Hop-Relay.pdf
+       Link: https://doi.org/10.1109/TNET.2023.3327754
+  [23] 01_TongQuan_Survey/23_Wael_2025_Survey-Resource-Allocation.pdf
+       Link: https://doi.org/10.1109/OJITS.2025.3584024
+  [24] 01_TongQuan_Survey/24_Annu_2024_Survey-6G-Sidelink.pdf
+       Link: https://doi.org/10.1109/OJVT.2024.3368240
+  [25] 01_TongQuan_Survey/25_Bazzi_2021_Sidelink-Design-Review.pdf
+       Link: https://doi.org/10.1109/ACCESS.2021.3094161
+  [26] 08_Khac/26_LeManhTuan_2025_Smart-RSU.pdf
+       Link: https://doi.org/10.54939/1859-1043.j.mst.IITE.2025.35-44
+  [31] 08_Khac/31_CTTC_2024_5G-LENA.pdf
+       Ghi chú: Mã nguồn, không phải PDF: git clone https://gitlab.com/cttc-lena/nr.git
+  [33] 04_AoI_DoTuoiThongTin/33_Kaul_2012_Real-Time-Status.pdf
+       Link: https://doi.org/10.1109/INFCOM.2012.6195689
+  [34] 07_PhuongPhapLuan_ThongKe/34_Su_2001_Mobility-Prediction.pdf
+       Link: https://doi.org/10.1002/nem.386
+       Ghi chú: Kiểm tra lại DOI (bản trích gốc không có DOI)
+  [36] 07_PhuongPhapLuan_ThongKe/36_Montgomery_2017_Design-Analysis-Experiments.pdf
+       Ghi chú: Sách thương mại - mượn thư viện / mua bản điện tử
+  [37] 07_PhuongPhapLuan_ThongKe/37_Law_2015_Simulation-Modeling-Analysis.pdf
+       Ghi chú: Sách thương mại - mượn thư viện / mua bản điện tử
+  [40] 08_Khac/40_TTg_2024_QD36-QuyHoach-HaTangTTTT.pdf
+       Ghi chú: Tra 'Quyết định 36/QĐ-TTg 2024' trên https://vanban.chinhphu.vn
+  [41] 04_AoI_DoTuoiThongTin/41_Rolich_2024_AoI-Congestion-Control.pdf
+       Link: https://doi.org/10.1109/MedComNet62012.2024.10578132
