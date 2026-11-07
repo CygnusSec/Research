@@ -1,7 +1,7 @@
 ---
 type: moc
 ---
-# Bản đồ đề tài
+# **Nghiên cứu cơ chế duy trì liên lạc thích nghi theo tính di động giữa các UE trong mạng 5G NR Sidelink Mode 2**
 
 **Nghiên cứu cơ chế duy trì liên lạc thích nghi theo tính di động giữa các UE trong mạng 5G NR Sidelink Mode 2**
 
