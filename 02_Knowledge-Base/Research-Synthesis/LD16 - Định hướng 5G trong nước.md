@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** bối cảnh
 - **Dùng ở mục đề cương:** 6.3
-- **Nguồn:** [[40_TTg_2024_QD36-QuyHoach-HaTangTTTT|[40]]]
+- **Nguồn:** [[34_TTg_2024_QD36-QuyHoach-HaTangTTTT|[34]]]
 - **Dẫn tới:** —
 - **Khái niệm:** —
 

@@ -5,7 +5,7 @@ type: method
 
 Tái hiện một kết quả đã công bố của [1] trên ns-3/5G-LENA trước khi dùng cho nghiên cứu mới; nếu sai khác thì xác định nguồn và ảnh hưởng đến câu hỏi nghiên cứu. Bộ đo chỉ tiêu tự viết được kiểm bằng trường hợp có đáp án biết trước. **Mốc: cuối 02/2027.**
 
-- **Nguồn:** [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]], [[31_CTTC_2024_5G-LENA|[31]]], [[03_Todisco_2021_Mode2-OpenSource-Simulator|[3]]], [[04_Gonzalez_2023_Mode2-Optimal-Management|[4]]], [[05_Lusvarghi_2024_Link-Level-Sidelink|[5]]]
+- **Nguồn:** [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]], [[07_CTTC_2024_5G-LENA|[7]]], [[08_Todisco_2021_Mode2-OpenSource-Simulator|[8]]], [[09_Gonzalez_2023_Mode2-Optimal-Management|[9]]], [[10_Lusvarghi_2024_Link-Level-Sidelink|[10]]]
 
 ## Tài liệu nguồn
 ```dataview

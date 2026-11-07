@@ -7,11 +7,11 @@ verified: false
 ---
 # LD13 — Cơ chế là thiết kế liên tầng
 
-> Vị trí, vận tốc nằm trong bản tin trạng thái do tầng trên sinh ra [35]; quyết định giữ/tái lựa chọn thuộc lớp MAC [28] → thông tin phải chuyển xuống MAC. Ràng buộc hiện thực, không phải nguyên lý.
+> Vị trí, vận tốc nằm trong bản tin trạng thái do tầng trên sinh ra [35]; quyết định giữ/tái lựa chọn thuộc lớp MAC [3] → thông tin phải chuyển xuống MAC. Ràng buộc hiện thực, không phải nguyên lý.
 
 - **Vai trò trong lập luận:** ràng buộc
 - **Dùng ở mục đề cương:** 11
-- **Nguồn:** [[35_ETSI_2019_EN302637-2-CAM-v1.4.1|[35]]], [[28_3GPP_2021_TS38321-v16.6.0|[28]]]
+- **Nguồn:** [[35_ETSI_2019_EN302637-2-CAM-v1.4.1|[35]]], [[03_3GPP_2021_TS38321-v16.6.0|[3]]]
 - **Dẫn tới:** [[ND3]]
 - **Khái niệm:** [[Thiet-ke-lien-tang]]
 

@@ -7,11 +7,11 @@ verified: false
 ---
 # LD07 — Thích nghi p không hoàn toàn mới
 
-> [41] đã thích nghi đồng thời p và RRI theo mức chiếm dụng kênh để giảm AoI, nhưng giả thiết mọi nút nghe được nhau và không bao gồm di động. Đề tài không coi việc thích nghi p là hoàn toàn mới.
+> [18] đã thích nghi đồng thời p và RRI theo mức chiếm dụng kênh để giảm AoI, nhưng giả thiết mọi nút nghe được nhau và không bao gồm di động. Đề tài không coi việc thích nghi p là hoàn toàn mới.
 
 - **Vai trò trong lập luận:** định vị đóng góp
 - **Dùng ở mục đề cương:** 6.1, 6.3
-- **Nguồn:** [[41_Rolich_2024_AoI-Congestion-Control|[41]]]
+- **Nguồn:** [[18_Rolich_2024_AoI-Congestion-Control|[18]]]
 - **Dẫn tới:** [[LD09 - KHOẢNG TRỐNG - vận tốc tương đối biến thiên|LD09]]
 - **Khái niệm:** [[Xac-suat-giu-p]] · [[Congestion-Control]]
 

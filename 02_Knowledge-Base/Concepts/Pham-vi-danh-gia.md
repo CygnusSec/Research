@@ -6,7 +6,7 @@ scope: thesis
 
 Cách tính dựa trên phạm vi của TR 37.885, bán kính kế thừa từ cấu hình tham chiếu của [1].
 
-- **Nguồn:** [[30_3GPP_2019_TR37885-v15.3.0|[30]]], [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]]
+- **Nguồn:** [[06_3GPP_2019_TR37885-v15.3.0|[6]]], [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]]
 - **Liên quan:** [[Ty-le-thong-tin-du-moi]] · [[Thoi-gian-tiep-xuc-du-bao]]
 
 ## Tài liệu nguồn

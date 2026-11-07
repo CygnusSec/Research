@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** ràng buộc
 - **Dùng ở mục đề cương:** 11
-- **Nguồn:** [[29_3GPP_2021_TS38331-v16.6.0|[29]]]
+- **Nguồn:** [[05_3GPP_2021_TS38331-v16.6.0|[5]]]
 - **Dẫn tới:** [[ND3]]
 - **Khái niệm:** [[Xac-suat-giu-p]]
 

@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** lý thuyết
 - **Dùng ở mục đề cương:** 6.3
-- **Nguồn:** [[28_3GPP_2021_TS38321-v16.6.0|[28]]], [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]]
+- **Nguồn:** [[03_3GPP_2021_TS38321-v16.6.0|[3]]], [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]]
 - **Dẫn tới:** [[Q1]]
 - **Khái niệm:** [[Bo-dem-tai-lua-chon]] · [[Xac-suat-giu-p]] · [[Thoi-gian-tiep-xuc-du-bao]]
 

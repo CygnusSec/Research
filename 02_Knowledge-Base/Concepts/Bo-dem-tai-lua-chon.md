@@ -6,7 +6,7 @@ scope: thesis
 
 Đặt bằng số nguyên ngẫu nhiên khi chọn tài nguyên (5–15 chu kỳ với RRI 100 ms), giảm sau mỗi chu kỳ phát; về 0 thì ra quyết định giữ/tái lựa chọn.
 
-- **Nguồn:** [[28_3GPP_2021_TS38321-v16.6.0|[28]]]
+- **Nguồn:** [[03_3GPP_2021_TS38321-v16.6.0|[3]]]
 - **Liên quan:** [[Xac-suat-giu-p]]
 
 ## Tài liệu nguồn

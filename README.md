@@ -68,7 +68,7 @@ Research/
 | Đối tượng | Chuẩn | Ví dụ |
 |---|---|---|
 | Thư mục đề tài | `<Topic>-<Type>` — Topic tiếng Anh, nối bằng `-`; Type ∈ `Thesis` `Paper` `Proposal` `Report` `Course` `Study` | `NR-Sidelink-Mode2-Thesis`, `V2X-AoI-Paper` |
-| PDF | `<NN>_<TácGiả>_<Năm>_<TừKhóa>.pdf` (NN = số thứ tự trong danh mục của đề tài) | `07_MolinaGalan_2024_ReEvaluation.pdf` |
+| PDF | `<NN>_<TácGiả>_<Năm>_<TừKhóa>.pdf` (NN = số thứ tự trong danh mục của đề tài) | `15_MolinaGalan_2024_ReEvaluation.pdf` |
 | Ghi chú bài báo (đề tài mới) | `<TácGiả>_<Năm>_<TừKhóa>` — **không đánh số** vì ghi chú dùng chung giữa các đề tài | `Rolich_2024_AoI-Congestion-Control` |
 | Ghi chú bài báo (đề tài NR-Sidelink-Mode2-Thesis) | Giữ tên có số như hiện tại | `01_Ali_2021_NR-V2X-Mode2-Overview` |
 | Luận điểm | `LDnn - <câu khẳng định ngắn>` | `LD05 - Giữ tài nguyên là con dao hai lưỡi` |

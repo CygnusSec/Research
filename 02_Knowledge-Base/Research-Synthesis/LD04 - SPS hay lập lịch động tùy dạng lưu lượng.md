@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** bối cảnh
 - **Dùng ở mục đề cương:** 6.1
-- **Nguồn:** [[06_Lusvarghi_2023_SPS-vs-Dynamic|[6]]]
+- **Nguồn:** [[11_Lusvarghi_2023_SPS-vs-Dynamic|[11]]]
 - **Dẫn tới:** —
 - **Khái niệm:** [[SB-SPS]] · [[Dynamic-Scheduling]] · [[Traffic-Model]]
 

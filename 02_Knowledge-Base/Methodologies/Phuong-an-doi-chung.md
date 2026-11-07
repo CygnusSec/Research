@@ -5,7 +5,7 @@ type: method
 
 So sánh cơ chế đề xuất với (1) xác suất giữ cố định đang dùng (được chọn tốt) và (2) lựa chọn ngẫu nhiên; cùng kịch bản, chỉ khác cơ chế lựa chọn tài nguyên.
 
-- **Nguồn:** [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]], [[36_Montgomery_2017_Design-Analysis-Experiments|[36]]]
+- **Nguồn:** [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]], [[39_Montgomery_2017_Design-Analysis-Experiments|[39]]]
 
 ## Tài liệu nguồn
 ```dataview

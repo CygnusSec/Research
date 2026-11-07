@@ -6,7 +6,7 @@ scope: thesis
 
 Khi bộ đếm tái lựa chọn về 0, UE giữ tài nguyên cũ với xác suất p hoặc chọn mới. Hiện p là tham số cấu hình cố định. **Đây là biến điều khiển duy nhất của đề tài**; chỉ dùng tập giá trị TS 38.331 cho phép.
 
-- **Nguồn:** [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]], [[28_3GPP_2021_TS38321-v16.6.0|[28]]], [[29_3GPP_2021_TS38331-v16.6.0|[29]]]
+- **Nguồn:** [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]], [[03_3GPP_2021_TS38321-v16.6.0|[3]]], [[05_3GPP_2021_TS38331-v16.6.0|[5]]]
 - **Liên quan:** [[Bo-dem-tai-lua-chon]] · [[Resource-Reselection]] · [[SB-SPS]]
 
 ## Tài liệu nguồn

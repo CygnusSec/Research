@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** động lực
 - **Dùng ở mục đề cương:** 6.1
-- **Nguồn:** [[09_Rolich_2025_Rethinking-Persistent-Scheduling|[9]]], [[10_Rolich_2024_AoI-Persistence-Propagation|[10]]], [[39_Bezmenov_2026_AoI-SPS|[39]]]
+- **Nguồn:** [[12_Rolich_2025_Rethinking-Persistent-Scheduling|[12]]], [[13_Rolich_2024_AoI-Persistence-Propagation|[13]]], [[14_Bezmenov_2026_AoI-SPS|[14]]]
 - **Dẫn tới:** [[Q1]]
 - **Khái niệm:** [[Xac-suat-giu-p]] · [[AoI]]
 

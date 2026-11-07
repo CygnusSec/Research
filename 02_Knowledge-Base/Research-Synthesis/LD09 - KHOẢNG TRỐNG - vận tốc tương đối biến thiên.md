@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** khoảng trống
 - **Dùng ở mục đề cương:** 6.1, 6.3
-- **Nguồn:** [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]], [[41_Rolich_2024_AoI-Congestion-Control|[41]]], [[11_Dayal_2023_Adaptive-RRI|[11]]], [[12_Xu_2026_Velocity-Adaptive-AoI|[12]]]
+- **Nguồn:** [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]], [[18_Rolich_2024_AoI-Congestion-Control|[18]]], [[17_Dayal_2023_Adaptive-RRI|[17]]], [[20_Xu_2026_Velocity-Adaptive-AoI|[20]]]
 - **Dẫn tới:** [[Q1]] · [[Q2]]
 - **Khái niệm:** [[Thoi-gian-tiep-xuc-du-bao]] · [[Kich-ban-di-dong]]
 

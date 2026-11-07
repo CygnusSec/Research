@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** phương pháp
 - **Dùng ở mục đề cương:** 10.2
-- **Nguồn:** [[32_Morris_2019_Simulation-Studies|[32]]], [[36_Montgomery_2017_Design-Analysis-Experiments|[36]]], [[37_Law_2015_Simulation-Modeling-Analysis|[37]]]
+- **Nguồn:** [[40_Morris_2019_Simulation-Studies|[40]]], [[39_Montgomery_2017_Design-Analysis-Experiments|[39]]], [[41_Law_2015_Simulation-Modeling-Analysis|[41]]]
 - **Dẫn tới:** [[ND4]]
 - **Khái niệm:** [[Thiet-ke-thuc-nghiem]] · [[Simulation-Methodology]]
 

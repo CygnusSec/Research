@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** động lực
 - **Dùng ở mục đề cương:** 6.1
-- **Nguồn:** [[39_Bezmenov_2026_AoI-SPS|[39]]]
+- **Nguồn:** [[14_Bezmenov_2026_AoI-SPS|[14]]]
 - **Dẫn tới:** [[Q1]]
 - **Khái niệm:** [[Xac-suat-giu-p]] · [[AoI]] · [[Nguong-do-moi]]
 

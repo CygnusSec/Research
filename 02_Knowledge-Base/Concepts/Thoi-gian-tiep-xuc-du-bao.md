@@ -6,7 +6,7 @@ scope: thesis
 
 Thời gian còn lại mà láng giềng ở trong phạm vi đánh giá, dự báo từ vị trí, vận tốc và dấu thời gian trong bản tin trạng thái. **Đầu vào của cơ chế đề xuất.**
 
-- **Nguồn:** [[34_Su_2001_Mobility-Prediction|[34]]], [[35_ETSI_2019_EN302637-2-CAM-v1.4.1|[35]]]
+- **Nguồn:** [[38_Su_2001_Mobility-Prediction|[38]]], [[35_ETSI_2019_EN302637-2-CAM-v1.4.1|[35]]]
 - **Liên quan:** [[Mobility]] · [[Pham-vi-danh-gia]] · [[Chi-bao-tiep-xuc]]
 
 ## Tài liệu nguồn

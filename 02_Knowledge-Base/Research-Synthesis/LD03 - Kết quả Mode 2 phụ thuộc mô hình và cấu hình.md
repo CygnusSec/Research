@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** phương pháp
 - **Dùng ở mục đề cương:** 6.1
-- **Nguồn:** [[03_Todisco_2021_Mode2-OpenSource-Simulator|[3]]], [[04_Gonzalez_2023_Mode2-Optimal-Management|[4]]], [[05_Lusvarghi_2024_Link-Level-Sidelink|[5]]]
+- **Nguồn:** [[08_Todisco_2021_Mode2-OpenSource-Simulator|[8]]], [[09_Gonzalez_2023_Mode2-Optimal-Management|[9]]], [[10_Lusvarghi_2024_Link-Level-Sidelink|[10]]]
 - **Dẫn tới:** [[Kiem-chung-mo-hinh]]
 - **Khái niệm:** —
 

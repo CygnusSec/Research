@@ -6,7 +6,7 @@ scope: thesis
 
 Thông tin đủ mới khi tuổi bản tin mới nhất nhận thành công không vượt ngưỡng; khoảng chưa nhận được bản tin hợp lệ không tính là đủ mới. Chỉ tính khi hai UE còn trong phạm vi đánh giá. Chỉ tiêu phụ: PRR, PIR.
 
-- **Nguồn:** [[33_Kaul_2012_Real-Time-Status|[33]]], [[38_AbdelAziz_2018_URLLC-AoI-Tail|[38]]], [[30_3GPP_2019_TR37885-v15.3.0|[30]]], [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]]
+- **Nguồn:** [[36_Kaul_2012_Real-Time-Status|[36]]], [[37_AbdelAziz_2018_URLLC-AoI-Tail|[37]]], [[06_3GPP_2019_TR37885-v15.3.0|[6]]], [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]]
 - **Liên quan:** [[AoI]] · [[Nguong-do-moi]] · [[Pham-vi-danh-gia]] · [[PRR-Reliability]]
 
 ## Tài liệu nguồn

@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** lý thuyết
 - **Dùng ở mục đề cương:** 5, 6.1
-- **Nguồn:** [[02_Garcia_2021_Tutorial-5G-NR-V2X|[2]]], [[27_3GPP_2021_TS38214-v16.6.0|[27]]], [[28_3GPP_2021_TS38321-v16.6.0|[28]]], [[29_3GPP_2021_TS38331-v16.6.0|[29]]]
+- **Nguồn:** [[02_Garcia_2021_Tutorial-5G-NR-V2X|[2]]], [[04_3GPP_2021_TS38214-v16.6.0|[4]]], [[03_3GPP_2021_TS38321-v16.6.0|[3]]], [[05_3GPP_2021_TS38331-v16.6.0|[5]]]
 - **Dẫn tới:** [[ND1]]
 - **Khái niệm:** [[SB-SPS]] · [[Sensing-Exclusion]] · [[Bo-dem-tai-lua-chon]]
 

@@ -11,7 +11,7 @@ verified: false
 
 - **Vai trò trong lập luận:** phương pháp
 - **Dùng ở mục đề cương:** 10.2
-- **Nguồn:** [[30_3GPP_2019_TR37885-v15.3.0|[30]]], [[31_CTTC_2024_5G-LENA|[31]]], [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]]
+- **Nguồn:** [[06_3GPP_2019_TR37885-v15.3.0|[6]]], [[07_CTTC_2024_5G-LENA|[7]]], [[01_Ali_2021_NR-V2X-Mode2-Overview|[1]]]
 - **Dẫn tới:** [[ND2]]
 - **Khái niệm:** [[Simulation-Tools]] · [[Kiem-chung-mo-hinh]]
 

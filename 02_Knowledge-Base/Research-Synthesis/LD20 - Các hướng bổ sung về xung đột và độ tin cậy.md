@@ -7,11 +7,11 @@ verified: false
 ---
 # LD20 — Các hướng bổ sung về xung đột và độ tin cậy
 
-> Mô hình phân tích, xung đột, nhiễu [14]–[16]; tăng độ tin cậy [17]–[19]; lưu lượng cùng tồn tại [20], băng tần cao [21], chuyển tiếp nhiều chặng [22] — bổ sung cách giải thích và cải thiện Mode 2.
+> Mô hình phân tích, xung đột, nhiễu [21]–[23]; tăng độ tin cậy [24]–[26]; lưu lượng cùng tồn tại [27], băng tần cao [28], chuyển tiếp nhiều chặng [29] — bổ sung cách giải thích và cải thiện Mode 2.
 
 - **Vai trò trong lập luận:** bối cảnh
 - **Dùng ở mục đề cương:** 6.1
-- **Nguồn:** [[14_Elsharief_2025_Mode2-Analytical|[14]]], [[15_Tabassum_2025_Collision-Probabilities|[15]]], [[16_Rehman_2023_Multiple-Access-Interference|[16]]], [[17_Todisco_2024_Full-Duplex-Collision|[17]]], [[18_Bazzi_2026_Repetitions-SIC|[18]]], [[19_Elsharief_2026_CRSE|[19]]], [[20_Guerra_2025_Coexisting-Traffic|[20]]], [[21_Srivastava_2023_HighFreq-Power-Control|[21]]], [[22_Fu_2024_Multi-Hop-Relay|[22]]]
+- **Nguồn:** [[21_Elsharief_2025_Mode2-Analytical|[21]]], [[22_Tabassum_2025_Collision-Probabilities|[22]]], [[23_Rehman_2023_Multiple-Access-Interference|[23]]], [[24_Todisco_2024_Full-Duplex-Collision|[24]]], [[25_Bazzi_2026_Repetitions-SIC|[25]]], [[26_Elsharief_2026_CRSE|[26]]], [[27_Guerra_2025_Coexisting-Traffic|[27]]], [[28_Srivastava_2023_HighFreq-Power-Control|[28]]], [[29_Fu_2024_Multi-Hop-Relay|[29]]]
 - **Dẫn tới:** —
 - **Khái niệm:** [[Collision-Interference]] · [[Analytical-Model]]
 

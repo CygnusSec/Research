@@ -6,7 +6,7 @@ scope: thesis
 
 Mức giảm tối đa chấp nhận được của chỉ tiêu khi không có di động tương đối; xác lập theo ý nghĩa kỹ thuật, thống nhất với cán bộ hướng dẫn và **khóa trước khi chạy đánh giá**.
 
-- **Nguồn:** [[32_Morris_2019_Simulation-Studies|[32]]]
+- **Nguồn:** [[40_Morris_2019_Simulation-Studies|[40]]]
 - **Liên quan:** [[Thiet-ke-thuc-nghiem]]
 
 ## Tài liệu nguồn

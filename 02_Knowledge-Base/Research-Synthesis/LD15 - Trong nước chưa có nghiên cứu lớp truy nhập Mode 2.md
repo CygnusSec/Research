@@ -7,11 +7,11 @@ verified: false
 ---
 # LD15 — Trong nước chưa có nghiên cứu lớp truy nhập Mode 2
 
-> Nghiên cứu V2X ở Việt Nam chủ yếu ở mức ứng dụng (ví dụ [26]); chưa thấy công trình nghiên cứu cơ chế lựa chọn và giữ tài nguyên của NR Sidelink Mode 2.
+> Nghiên cứu V2X ở Việt Nam chủ yếu ở mức ứng dụng (ví dụ [33]); chưa thấy công trình nghiên cứu cơ chế lựa chọn và giữ tài nguyên của NR Sidelink Mode 2.
 
 - **Vai trò trong lập luận:** bối cảnh
 - **Dùng ở mục đề cương:** 6.2
-- **Nguồn:** [[26_LeManhTuan_2025_Smart-RSU|[26]]]
+- **Nguồn:** [[33_LeManhTuan_2025_Smart-RSU|[33]]]
 - **Dẫn tới:** —
 - **Khái niệm:** —
 
