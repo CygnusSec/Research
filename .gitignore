@@ -1,3 +1,28 @@
 .DS_Store
 __pycache__/
 *.tmp
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.tmp
+
+# Personal research library (local only)
+/04_Library/
+
+# Source documents in inbox
+/00_Inbox/**/*.pdf
+/00_Inbox/**/*.epub
+
+# Papers linked to individual research projects
+/01_Projects/*/Papers/**/*.pdf
+/01_Projects/*/Papers/**/*.epub
+
+# Large experimental data
+/01_Projects/*/03_Experiments/raw-data/
+/01_Projects/*/03_Experiments/processed-data/
+
+# Zotero database
+zotero.sqlite
+zotero.sqlite-*
