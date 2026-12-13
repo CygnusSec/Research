@@ -8,7 +8,7 @@ doi: "10.3390/electronics14040751"
 url: "https://doi.org/10.3390/electronics14040751"
 citekey: "tabassumCollisionProbabilitiesUser2025"
 zotero: "zotero://select/items/@tabassumCollisionProbabilitiesUser2025"
-group: "05_CaiTien_CapPhatTaiNguyen"
+group: "05_ResourceAllocation_Improvements"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +33,7 @@ chapter: []
 # [22] Collision Probabilities Between User Equipment Using 5G NR Sidelink Time-Domain-Based Resource Allocation in C-V2X
 
 > Tabassum, Oliveira (2025). *Electronics*. [DOI](https://doi.org/10.3390/electronics14040751)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/05_CaiTien_CapPhatTaiNguyen/22_Tabassum_2025_Collision-Probabilities.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/05_ResourceAllocation_Improvements/22_Tabassum_2025_Collision-Probabilities.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

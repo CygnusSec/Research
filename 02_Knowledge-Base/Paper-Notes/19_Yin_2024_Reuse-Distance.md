@@ -8,7 +8,7 @@ doi: "10.3390/s24010253"
 url: "https://doi.org/10.3390/s24010253"
 citekey: "yinReuseDistanceAidedResource2023"
 zotero: "zotero://select/items/@yinReuseDistanceAidedResource2023"
-group: "05_CaiTien_CapPhatTaiNguyen"
+group: "05_ResourceAllocation_Improvements"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +33,7 @@ chapter: []
 # [19] Reuse Distance-Aided Resource Selection Mechanisms for NR-V2X Sidelink Communication
 
 > Yin, Hwang (2024). *Sensors*. [DOI](https://doi.org/10.3390/s24010253)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/05_CaiTien_CapPhatTaiNguyen/19_Yin_2024_Reuse-Distance.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/05_ResourceAllocation_Improvements/19_Yin_2024_Reuse-Distance.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

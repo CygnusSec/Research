@@ -1,5 +1,6 @@
 ---
 ref: 38
+ref_dc: 26
 title: "Mobility prediction and routing in ad hoc wireless networks"
 authors: "Su, Lee, Gerla"
 year: 2001
@@ -8,7 +9,7 @@ doi: "10.1002/nem.386"
 url: "https://doi.org/10.1002/nem.386"
 citekey: "suMobilityPredictionRouting2001"
 zotero: "zotero://select/items/@suMobilityPredictionRouting2001"
-group: "07_PhuongPhapLuan_ThongKe"
+group: "07_Methodology_Statistics"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +34,7 @@ chapter: []
 # [38] Mobility prediction and routing in ad hoc wireless networks
 
 > Su, Lee, Gerla (2001). *International Journal of Network Management*. [DOI](https://doi.org/10.1002/nem.386)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/07_PhuongPhapLuan_ThongKe/38_Su_2001_Mobility-Prediction.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/07_Methodology_Statistics/38_Su_2001_Mobility-Prediction.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

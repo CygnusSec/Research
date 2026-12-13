@@ -1,5 +1,6 @@
 ---
 ref: 25
+ref_dc: 21
 title: "Exploiting Repetitions and Interference Cancellation for the 6G-V2X Sidelink Autonomous Mode"
 authors: "Bazzi, Todisco, Molinaro, Berthet, Stirling-Gallacher, Campolo"
 year: 2026
@@ -8,7 +9,7 @@ doi: "10.1109/TVT.2025.3592028"
 url: "https://doi.org/10.1109/TVT.2025.3592028"
 citekey: "bazziExploitingRepetitionsInterference2026"
 zotero: "zotero://select/items/@bazziExploitingRepetitionsInterference2026"
-group: "05_CaiTien_CapPhatTaiNguyen"
+group: "05_ResourceAllocation_Improvements"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +34,7 @@ chapter: []
 # [25] Exploiting Repetitions and Interference Cancellation for the 6G-V2X Sidelink Autonomous Mode
 
 > Bazzi, Todisco, Molinaro, Berthet, Stirling-Gallacher, Campolo (2026). *IEEE Transactions on Vehicular Technology*. [DOI](https://doi.org/10.1109/TVT.2025.3592028)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/05_CaiTien_CapPhatTaiNguyen/25_Bazzi_2026_Repetitions-SIC.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/05_ResourceAllocation_Improvements/25_Bazzi_2026_Repetitions-SIC.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

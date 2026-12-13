@@ -8,7 +8,7 @@ doi: "10.3390/s23104901"
 url: "https://doi.org/10.3390/s23104901"
 citekey: "rehmanImpactMultipleAccess2023"
 zotero: "zotero://select/items/@rehmanImpactMultipleAccess2023"
-group: "02_MoPhong_DanhGiaHieuNang"
+group: "02_Simulation_Evaluation"
 type: "paper"
 status: "to-read"
 priority: "low"
@@ -33,7 +33,7 @@ chapter: []
 # [23] On the Impact of Multiple Access Interference in LTE-V2X and NR-V2X Sidelink Communications
 
 > Rehman, Valentini, Cinque, Di Marco, Santucci (2023). *Sensors*. [DOI](https://doi.org/10.3390/s23104901)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/02_MoPhong_DanhGiaHieuNang/23_Rehman_2023_Multiple-Access-Interference.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/02_Simulation_Evaluation/23_Rehman_2023_Multiple-Access-Interference.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

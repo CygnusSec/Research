@@ -1,5 +1,6 @@
 ---
 ref: 2
+ref_dc: 2
 title: "A Tutorial on 5G NR V2X Communications"
 authors: "Garcia, Molina-Galan, Boban et al."
 year: 2021
@@ -8,7 +9,7 @@ doi: "10.1109/COMST.2021.3057017"
 url: "https://doi.org/10.1109/COMST.2021.3057017"
 citekey: "garciaTutorial5GNR2021"
 zotero: "zotero://select/items/@garciaTutorial5GNR2021"
-group: "01_TongQuan_Survey"
+group: "01_Overview_Survey"
 type: "survey"
 status: "to-read"
 priority: "high"
@@ -29,11 +30,12 @@ supports: []
 contradicts: []
 related: []
 chapter: []
+aliases: ["Castañeda Garcia 2021"]
 ---
 # [02] A Tutorial on 5G NR V2X Communications
 
 > Garcia, Molina-Galan, Boban et al. (2021). *IEEE Communications Surveys & Tutorials*. [DOI](https://doi.org/10.1109/COMST.2021.3057017)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/01_TongQuan_Survey/02_Garcia_2021_Tutorial-5G-NR-V2X.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/01_Overview_Survey/02_Garcia_2021_Tutorial-5G-NR-V2X.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu
@@ -58,3 +60,14 @@ chapter: []
 
 ## 7. Nhận xét & ý tưởng của tôi
 
+## Đọc theo kế hoạch tuần
+**Khái niệm nền trong nguồn này:** —
+
+### Ghi chú lượt 1 (đọc nhanh)
+-
+
+### Ghi chú lượt 2 (đọc kỹ, lời của mình)
+-
+
+### Hình/bảng cần nhớ
+-

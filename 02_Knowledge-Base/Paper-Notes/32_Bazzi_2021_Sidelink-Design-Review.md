@@ -1,5 +1,6 @@
 ---
 ref: 32
+ref_dc: 15
 title: "On the Design of Sidelink for Cellular V2X: A Literature Review and Outlook for Future"
 authors: "Bazzi, Berthet, Campolo, Masini, Molinaro, Zanella"
 year: 2021
@@ -8,7 +9,7 @@ doi: "10.1109/ACCESS.2021.3094161"
 url: "https://doi.org/10.1109/ACCESS.2021.3094161"
 citekey: "bazziDesignSidelinkCellular2021"
 zotero: "zotero://select/items/@bazziDesignSidelinkCellular2021"
-group: "01_TongQuan_Survey"
+group: "01_Overview_Survey"
 type: "survey"
 status: "to-read"
 priority: "medium"
@@ -33,7 +34,7 @@ chapter: []
 # [32] On the Design of Sidelink for Cellular V2X: A Literature Review and Outlook for Future
 
 > Bazzi, Berthet, Campolo, Masini, Molinaro, Zanella (2021). *IEEE Access*. [DOI](https://doi.org/10.1109/ACCESS.2021.3094161)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/01_TongQuan_Survey/32_Bazzi_2021_Sidelink-Design-Review.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/01_Overview_Survey/32_Bazzi_2021_Sidelink-Design-Review.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

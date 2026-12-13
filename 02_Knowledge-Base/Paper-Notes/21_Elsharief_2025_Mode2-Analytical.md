@@ -8,7 +8,7 @@ doi: "10.1109/ACCESS.2025.3596946"
 url: "https://doi.org/10.1109/ACCESS.2025.3596946"
 citekey: "elshariefAdvancingNRV2XEvaluating2025"
 zotero: "zotero://select/items/@elshariefAdvancingNRV2XEvaluating2025"
-group: "02_MoPhong_DanhGiaHieuNang"
+group: "02_Simulation_Evaluation"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +33,7 @@ chapter: []
 # [21] Advancing NR-V2X: Evaluating Mode 2 Performance Through Analytical Modeling and Simulations
 
 > Elsharief, Sabuj, Jeong, Jo (2025). *IEEE Access*. [DOI](https://doi.org/10.1109/ACCESS.2025.3596946)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/02_MoPhong_DanhGiaHieuNang/21_Elsharief_2025_Mode2-Analytical.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/02_Simulation_Evaluation/21_Elsharief_2025_Mode2-Analytical.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

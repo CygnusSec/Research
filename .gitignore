@@ -9,3 +9,7 @@
 
 # Ngoại lệ: PDF đề cương của chính mình
 !De-cuong/*.pdf
+__pycache__/
+
+# Plugin Obsidian cài trên từng máy
+.obsidian/plugins/

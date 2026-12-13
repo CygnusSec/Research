@@ -1,5 +1,6 @@
 ---
 ref: 11
+ref_dc: 11
 title: "A comparative analysis of the semi-persistent and dynamic scheduling schemes in NR-V2X mode 2"
 authors: "Lusvarghi, Molina-Galan, Coll-Perales, Gozalvez, Merani"
 year: 2023
@@ -8,7 +9,7 @@ doi: "10.1016/j.vehcom.2023.100628"
 url: "https://doi.org/10.1016/j.vehcom.2023.100628"
 citekey: "lusvarghiComparativeAnalysisSemipersistent2023"
 zotero: "zotero://select/items/@lusvarghiComparativeAnalysisSemipersistent2023"
-group: "03_LapLich_SPS_ReEvaluation"
+group: "03_Scheduling_SPS_ReEvaluation"
 type: "paper"
 status: "to-read"
 priority: "high"
@@ -33,7 +34,7 @@ chapter: []
 # [11] A comparative analysis of the semi-persistent and dynamic scheduling schemes in NR-V2X mode 2
 
 > Lusvarghi, Molina-Galan, Coll-Perales, Gozalvez, Merani (2023). *Vehicular Communications*. [DOI](https://doi.org/10.1016/j.vehcom.2023.100628)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/03_LapLich_SPS_ReEvaluation/11_Lusvarghi_2023_SPS-vs-Dynamic.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/03_Scheduling_SPS_ReEvaluation/11_Lusvarghi_2023_SPS-vs-Dynamic.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

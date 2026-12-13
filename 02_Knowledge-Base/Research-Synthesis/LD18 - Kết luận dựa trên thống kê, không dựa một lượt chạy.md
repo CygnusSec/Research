@@ -18,7 +18,7 @@ verified: false
 ## Bằng chứng từ tài liệu (tự cập nhật khi bạn điền ghi chú bài)
 ```dataview
 TABLE WITHOUT ID ref AS "#", file.link AS "Tài liệu", status AS "Trạng thái", findings AS "Kết quả chính"
-FROM "Research/02_Knowledge-Base/Paper-Notes"
+FROM "02_Knowledge-Base/Paper-Notes"
 WHERE ref AND contains(this.file.outlinks, file.link)
 SORT ref ASC
 ```

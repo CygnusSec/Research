@@ -7,7 +7,7 @@ verified: false
 ---
 # LD09 — KHOẢNG TRỐNG - vận tốc tương đối biến thiên
 
-> Trong phạm vi các công trình ở Bảng 1, chưa có công trình nào đánh giá trong điều kiện vận tốc tương đối giữa các UE biến thiên theo thời gian; khoảng trống cần kiểm chứng là dùng thời gian tiếp xúc dự báo từ thông tin di động cục bộ để điều chỉnh p.
+> Trong phạm vi các công trình ở Bảng 1, ảnh hưởng của di động tương đối biến thiên theo thời gian đến hiệu quả duy trì tài nguyên và độ mới thông tin giữa các UE chưa được làm rõ trong những điều kiện mô phỏng xác định. Dùng thông tin di động cục bộ (ví dụ thời gian tiếp xúc dự báo) để điều chỉnh cơ chế là một hướng cần đánh giá tính khả thi.
 
 - **Vai trò trong lập luận:** khoảng trống
 - **Dùng ở mục đề cương:** 6.1, 6.3
@@ -18,7 +18,7 @@ verified: false
 ## Bằng chứng từ tài liệu (tự cập nhật khi bạn điền ghi chú bài)
 ```dataview
 TABLE WITHOUT ID ref AS "#", file.link AS "Tài liệu", status AS "Trạng thái", findings AS "Kết quả chính"
-FROM "Research/02_Knowledge-Base/Paper-Notes"
+FROM "02_Knowledge-Base/Paper-Notes"
 WHERE ref AND contains(this.file.outlinks, file.link)
 SORT ref ASC
 ```

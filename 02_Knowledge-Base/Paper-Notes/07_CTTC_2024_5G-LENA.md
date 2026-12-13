@@ -1,5 +1,6 @@
 ---
 ref: 7
+ref_dc: 7
 title: "5G-LENA NR V2X v1.1: mã nguồn và hướng dẫn sử dụng"
 authors: "CTTC"
 year: 2024
@@ -8,7 +9,7 @@ doi: ""
 url: "https://gitlab.com/cttc-lena/nr"
 citekey: ""
 zotero: ""
-group: "08_Khac"
+group: "08_Other"
 type: "code"
 status: "to-read"
 priority: "high"

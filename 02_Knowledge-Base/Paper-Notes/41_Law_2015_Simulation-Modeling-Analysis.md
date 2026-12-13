@@ -1,5 +1,6 @@
 ---
 ref: 41
+ref_dc: 27
 title: "Simulation Modeling and Analysis, 5th ed."
 authors: "Law"
 year: 2015
@@ -8,7 +9,7 @@ doi: ""
 url: ""
 citekey: ""
 zotero: ""
-group: "07_PhuongPhapLuan_ThongKe"
+group: "07_Methodology_Statistics"
 type: "book"
 status: "to-read"
 priority: "low"
@@ -33,7 +34,7 @@ chapter: []
 # [41] Simulation Modeling and Analysis, 5th ed.
 
 > Law (2015). *McGraw-Hill*.
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/07_PhuongPhapLuan_ThongKe/41_Law_2015_Simulation-Modeling-Analysis.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/07_Methodology_Statistics/41_Law_2015_Simulation-Modeling-Analysis.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

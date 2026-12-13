@@ -8,7 +8,7 @@ doi: "10.1109/ACCESS.2023.3295822"
 url: "https://doi.org/10.1109/ACCESS.2023.3295822"
 citekey: "srivastavaEnhancedDistributedResource2023"
 zotero: "zotero://select/items/@srivastavaEnhancedDistributedResource2023"
-group: "05_CaiTien_CapPhatTaiNguyen"
+group: "05_ResourceAllocation_Improvements"
 type: "paper"
 status: "to-read"
 priority: "low"
@@ -33,7 +33,7 @@ chapter: []
 # [28] Enhanced Distributed Resource Selection and Power Control for High Frequency NR V2X Sidelink
 
 > Srivastava, Datta, Goyal et al. (2023). *IEEE Access*. [DOI](https://doi.org/10.1109/ACCESS.2023.3295822)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/05_CaiTien_CapPhatTaiNguyen/28_Srivastava_2023_HighFreq-Power-Control.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/05_ResourceAllocation_Improvements/28_Srivastava_2023_HighFreq-Power-Control.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

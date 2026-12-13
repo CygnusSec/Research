@@ -8,7 +8,7 @@ doi: "10.1109/TVT.2023.3318235"
 url: "https://doi.org/10.1109/TVT.2023.3318235"
 citekey: "molina-galanImpactReevaluation5G"
 zotero: "zotero://select/items/@molina-galanImpactReevaluation5G"
-group: "03_LapLich_SPS_ReEvaluation"
+group: "03_Scheduling_SPS_ReEvaluation"
 type: "paper"
 status: "to-read"
 priority: "high"
@@ -33,7 +33,7 @@ chapter: []
 # [15] On the Impact of Re-Evaluation in 5G NR V2X Mode 2
 
 > Molina-Galan, Lusvarghi, Coll-Perales, Gozalvez, Merani (2024). *IEEE Transactions on Vehicular Technology*. [DOI](https://doi.org/10.1109/TVT.2023.3318235)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/03_LapLich_SPS_ReEvaluation/15_MolinaGalan_2024_ReEvaluation.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/03_Scheduling_SPS_ReEvaluation/15_MolinaGalan_2024_ReEvaluation.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

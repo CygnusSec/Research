@@ -1,5 +1,6 @@
 ---
 ref: 12
+ref_dc: 12
 title: "Rethinking Persistent Scheduling in 5G New Radio Vehicle-to-Everything Sidelink Communications"
 authors: "Rolich, Yildiz, Turcanu, Vinel, Baiocchi"
 year: 2025
@@ -8,7 +9,7 @@ doi: "10.1109/ACCESS.2025.3611486"
 url: "https://doi.org/10.1109/ACCESS.2025.3611486"
 citekey: "rolichRethinkingPersistentScheduling2025"
 zotero: "zotero://select/items/@rolichRethinkingPersistentScheduling2025"
-group: "03_LapLich_SPS_ReEvaluation"
+group: "03_Scheduling_SPS_ReEvaluation"
 type: "paper"
 status: "to-read"
 priority: "high"
@@ -33,7 +34,7 @@ chapter: []
 # [12] Rethinking Persistent Scheduling in 5G New Radio Vehicle-to-Everything Sidelink Communications
 
 > Rolich, Yildiz, Turcanu, Vinel, Baiocchi (2025). *IEEE Access*. [DOI](https://doi.org/10.1109/ACCESS.2025.3611486)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/03_LapLich_SPS_ReEvaluation/12_Rolich_2025_Rethinking-Persistent-Scheduling.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/03_Scheduling_SPS_ReEvaluation/12_Rolich_2025_Rethinking-Persistent-Scheduling.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

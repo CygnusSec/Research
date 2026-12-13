@@ -13,7 +13,7 @@ GROUP BY status
 ## 2. Ưu tiên cao chưa đọc
 ```dataview
 TABLE WITHOUT ID ref AS "#", file.link AS "Tài liệu", year AS "Năm", category AS "Nhóm"
-FROM "Research/02_Knowledge-Base/Paper-Notes"
+FROM "02_Knowledge-Base/Paper-Notes"
 WHERE priority = "high" AND status = "to-read"
 SORT ref ASC
 ```
@@ -59,7 +59,7 @@ SORT ref ASC
 ## 7. Theo nhóm
 ```dataview
 TABLE WITHOUT ID key AS "Nhóm", length(rows) AS "Số", rows.file.link AS "Tài liệu"
-FROM "Research/02_Knowledge-Base/Paper-Notes"
+FROM "02_Knowledge-Base/Paper-Notes"
 GROUP BY category
 SORT key ASC
 ```

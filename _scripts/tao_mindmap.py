@@ -7,7 +7,7 @@ Tạo 2 file trong Research/01_Projects/NR-Sidelink-Mode2-Thesis/02_Research-Des
   - Mindmap-de-tai.md     : cùng cây cho plugin Mindmap NextGen (gập/mở nhánh, bấm để mở ghi chú).
                             Mở file -> Cmd+P -> gõ "Mindmap" -> mở preview.
 
-Yêu cầu: đặt cùng thư mục với tao_tri_thuc.py. Chạy ở DylanTran_Work:
+Yêu cầu: đặt cùng thư mục với tao_tri_thuc.py. Chạy ở thư mục gốc vault Research/:
     python3 tao_mindmap.py
 Chạy lại sẽ ghi đè 2 file trên.
 """
@@ -16,7 +16,7 @@ from pathlib import Path
 
 import tao_tri_thuc as T
 
-OUTDIR = Path("Research/01_Projects/NR-Sidelink-Mode2-Thesis/02_Research-Design")
+OUTDIR = (Path(__file__).resolve().parent.parent / "01_Projects/NR-Sidelink-Mode2-Thesis/02_Research-Design")
 
 
 # ---------- nhãn & liên kết ----------
@@ -51,7 +51,7 @@ def P(*ns):
 RIGHT = [
     ("1", branch("❓ Câu hỏi & giả thuyết", [
         note("Q1", "Q1 · Di động thay đổi → độ mới thông tin dưới p cố định?", [note("ND3", "Trả lời ở ND3")]),
-        note("Q2", "Q2 · p thích nghi theo thời gian tiếp xúc tốt hơn p cố định?", [
+        note("Q2", "Q2 · Hướng thích nghi nào khả thi, có cải thiện so với p cố định?", [
             note("H1", "H1 · Tăng tỷ lệ thông tin đủ mới khi di động thay đổi"),
             note("H2", "H2 · Không thua kém quá biên khi không di động tương đối"),
             note("ND4", "Kiểm định ở ND4"),
@@ -167,8 +167,9 @@ def build_md():
     """Mindmap cho plugin Mindmap NextGen: link dạng obsidian:// để bấm mở ghi chú."""
     import re
     import urllib.parse
-    vault = Path.cwd().name  # tên vault = thư mục đang chạy (DylanTran_Work)
-    paths = {f.stem: f.with_suffix("").as_posix() for f in Path("Research").rglob("*.md")}
+    root = Path(__file__).resolve().parent.parent
+    vault = root.name  # tên vault = thư mục gốc repo (Research)
+    paths = {f.stem: f.relative_to(root).with_suffix("").as_posix() for f in root.rglob("*.md")}
 
     def mdlink(text):
         def rep(m):
@@ -195,8 +196,8 @@ def build_md():
 
 
 def main():
-    if not Path("Research").is_dir():
-        print("Không thấy Research/ - hãy chạy ở thư mục DylanTran_Work")
+    if not Path(__file__).resolve().parent.parent.is_dir():
+        print("Không thấy Research/ - kiểm tra cấu trúc thư mục Research/")
         return
     OUTDIR.mkdir(parents=True, exist_ok=True)
     data = build_canvas()

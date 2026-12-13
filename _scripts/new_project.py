@@ -6,9 +6,9 @@ Naming standard:   01_Projects/<Topic>-<Type>
   Topic : short English name, words joined by hyphens, letters/digits only (e.g. NR-Sidelink-Mode2)
   Type  : Thesis | Paper | Proposal | Report | Course | Study
 
-Run from the vault root (DylanTran_Work, the folder that contains Research/):
+Run from the vault root (Research/); paths are resolved from the script location:
 
-  python3 Research/_scripts/new_project.py NR-Sidelink-Mode2 --type Thesis \
+  python3 _scripts/new_project.py NR-Sidelink-Mode2 --type Thesis \
       --title-en "A Study of a Mobility-Adaptive Mechanism for Maintaining Communication between UEs in 5G NR Sidelink Mode 2 Networks" \
       --title-vi "Nghiên cứu cơ chế duy trì liên lạc thích nghi theo tính di động giữa các UE trong mạng 5G NR Sidelink Mode 2" \
       --supervisor "Assoc. Prof. Pham Thanh Giang" --push
@@ -22,7 +22,7 @@ import re
 import subprocess
 from pathlib import Path
 
-RESEARCH = Path("Research")
+RESEARCH = Path(__file__).resolve().parent.parent
 PROJECTS = RESEARCH / "01_Projects"
 TYPES = ["Thesis", "Paper", "Proposal", "Report", "Course", "Study"]
 
@@ -43,7 +43,7 @@ SUBDIRS = [
     "06_Deliverables",                 # frozen submitted versions
 ]
 
-PAPER_NOTES = "Research/02_Knowledge-Base/Paper-Notes"
+PAPER_NOTES = "02_Knowledge-Base/Paper-Notes"
 
 README = """# Projects — naming & layout standard
 
@@ -57,7 +57,7 @@ Each project contains: `Papers/`, `00_Management/`, `01_Literature-Review/`, `02
 Shared knowledge (paper notes, concepts, claims) lives in `02_Knowledge-Base/` and is linked to a
 project with the property `project: ["[[<Folder>]]"]`.
 
-Create a project:  `python3 Research/_scripts/new_project.py <Topic> --type <Type> --title-en "..." --push`
+Create a project:  `python3 _scripts/new_project.py <Topic> --type <Type> --title-en "..." --push`
 Commit messages: English, imperative mood (e.g. "Add project X", "Update literature matrix").
 """
 
@@ -83,7 +83,7 @@ GROUP BY status
 ## Claims, questions, hypotheses, work packages
 ```dataview
 TABLE WITHOUT ID file.link AS "Note", type AS "Type"
-FROM "Research"
+FROM "01_Projects" OR "02_Knowledge-Base"
 WHERE contains(project, [[{name}]]) AND !contains(list("paper", "survey", "standard", "book", "code", "policy", "project"), type)
 SORT type ASC, file.name ASC
 ```
@@ -127,7 +127,7 @@ def main():
     a = ap.parse_args()
 
     if not RESEARCH.is_dir():
-        print("Không thấy Research/ - hãy chạy ở thư mục vault (DylanTran_Work)")
+        print("Không thấy Research/ - kiểm tra cấu trúc thư mục Research/")
         return
     if not re.fullmatch(r"[A-Za-z0-9]+(-[A-Za-z0-9]+)*", a.topic):
         print("Tên đề tài không đúng chuẩn: chỉ chữ/số tiếng Anh, nối bằng dấu '-' (vd: NR-Sidelink-Mode2)")

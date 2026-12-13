@@ -8,7 +8,7 @@ doi: "10.1002/sim.8086"
 url: "https://doi.org/10.1002/sim.8086"
 citekey: "morrisUsingSimulationStudies2019"
 zotero: "zotero://select/items/@morrisUsingSimulationStudies2019"
-group: "07_PhuongPhapLuan_ThongKe"
+group: "07_Methodology_Statistics"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +33,7 @@ chapter: []
 # [40] Using simulation studies to evaluate statistical methods
 
 > Morris, White, Crowther (2019). *Statistics in Medicine*. [DOI](https://doi.org/10.1002/sim.8086)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/07_PhuongPhapLuan_ThongKe/40_Morris_2019_Simulation-Studies.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/07_Methodology_Statistics/40_Morris_2019_Simulation-Studies.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

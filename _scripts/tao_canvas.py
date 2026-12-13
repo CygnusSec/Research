@@ -4,7 +4,7 @@ Tạo Obsidian Canvas thể hiện toàn bộ liên kết: 41 tài liệu -> lu�
 -> câu hỏi / giả thuyết -> nội dung -> đề tài. Mũi tên có nhãn và màu theo loại quan hệ.
 
 Yêu cầu: đã chạy tao_ma_tran.py và tao_tri_thuc.py; đặt file này cùng thư mục với tao_tri_thuc.py.
-Cách chạy (ở thư mục DylanTran_Work):
+Cách chạy (ở thư mục gốc vault Research/):
     python3 tao_canvas.py
 Kết quả: Research/01_Projects/NR-Sidelink-Mode2-Thesis/02_Research-Design/Ban-do-lien-ket.canvas
 (Chạy lại sẽ GHI ĐÈ canvas này — nếu bạn đã tự sắp xếp lại, hãy đổi tên bản của bạn trước.)
@@ -14,13 +14,13 @@ from pathlib import Path
 
 import tao_tri_thuc as T
 
-OUT = Path("Research/01_Projects/NR-Sidelink-Mode2-Thesis/02_Research-Design/Ban-do-lien-ket.canvas")
-PN = "Research/02_Knowledge-Base/Paper-Notes"
-PATH_CLAIM = "Research/02_Knowledge-Base/Research-Synthesis"
-PATH_CONCEPT = "Research/02_Knowledge-Base/Concepts"
-PATH_METHOD = "Research/02_Knowledge-Base/Methodologies"
-PATH_RQ = "Research/02_Knowledge-Base/Research-Questions"
-PATH_DESIGN = "Research/01_Projects/NR-Sidelink-Mode2-Thesis/02_Research-Design"
+OUT = (Path(__file__).resolve().parent.parent / "01_Projects/NR-Sidelink-Mode2-Thesis/02_Research-Design/Ban-do-lien-ket.canvas")
+PN = "02_Knowledge-Base/Paper-Notes"
+PATH_CLAIM = "02_Knowledge-Base/Research-Synthesis"
+PATH_CONCEPT = "02_Knowledge-Base/Concepts"
+PATH_METHOD = "02_Knowledge-Base/Methodologies"
+PATH_RQ = "02_Knowledge-Base/Research-Questions"
+PATH_DESIGN = "01_Projects/NR-Sidelink-Mode2-Thesis/02_Research-Design"
 
 GROUP_OF = {1: "02", 2: "01", 8: "02", 9: "02", 10: "02", 11: "03", 15: "03", 16: "03", 12: "03", 13: "04",
             17: "04", 20: "04", 19: "05", 21: "02", 22: "05", 23: "02", 24: "05", 25: "05", 26: "05",
@@ -50,7 +50,7 @@ eid = 0
 
 
 def add_file(key, path, x, y, color=None, w=W, h=H):
-    if not Path(path).exists():
+    if not (Path(__file__).resolve().parent.parent / path).exists():
         print(f"  ! bỏ qua (không thấy file): {path}")
         return
     n = {"id": key, "type": "file", "file": path, "x": x, "y": y, "width": w, "height": h}
@@ -95,8 +95,8 @@ def paper_key(n):
 
 
 def main():
-    if not Path("Research").is_dir():
-        print("Không thấy Research/ - hãy chạy ở thư mục DylanTran_Work")
+    if not Path(__file__).resolve().parent.parent.is_dir():
+        print("Không thấy Research/ - kiểm tra cấu trúc thư mục Research/")
         return
 
     # --- Cột 1: tài liệu theo nhóm ---

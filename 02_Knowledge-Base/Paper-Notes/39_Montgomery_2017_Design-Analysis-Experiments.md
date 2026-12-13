@@ -8,7 +8,7 @@ doi: ""
 url: ""
 citekey: ""
 zotero: ""
-group: "07_PhuongPhapLuan_ThongKe"
+group: "07_Methodology_Statistics"
 type: "book"
 status: "to-read"
 priority: "low"
@@ -33,7 +33,7 @@ chapter: []
 # [39] Design and Analysis of Experiments, 9th ed.
 
 > Montgomery (2017). *Wiley*.
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/07_PhuongPhapLuan_ThongKe/39_Montgomery_2017_Design-Analysis-Experiments.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/07_Methodology_Statistics/39_Montgomery_2017_Design-Analysis-Experiments.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

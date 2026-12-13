@@ -8,7 +8,7 @@ doi: "10.1016/j.comnet.2024.110763"
 url: "https://doi.org/10.1016/j.comnet.2024.110763"
 citekey: "todiscoFullDuplexBased2024"
 zotero: "zotero://select/items/@todiscoFullDuplexBased2024"
-group: "05_CaiTien_CapPhatTaiNguyen"
+group: "05_ResourceAllocation_Improvements"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +33,7 @@ chapter: []
 # [24] Full duplex based collision detection to enhance the V2X sidelink autonomous mode
 
 > Todisco, Campolo, Molinaro, Berthet, Stirling-Gallacher, Bazzi (2024). *Computer Networks*. [DOI](https://doi.org/10.1016/j.comnet.2024.110763)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/05_CaiTien_CapPhatTaiNguyen/24_Todisco_2024_Full-Duplex-Collision.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/05_ResourceAllocation_Improvements/24_Todisco_2024_Full-Duplex-Collision.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

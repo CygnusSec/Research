@@ -10,5 +10,5 @@ Each project contains: `Papers/`, `00_Management/`, `01_Literature-Review/`, `02
 Shared knowledge (paper notes, concepts, claims) lives in `02_Knowledge-Base/` and is linked to a
 project with the property `project: ["[[<Folder>]]"]`.
 
-Create a project:  `python3 Research/_scripts/new_project.py <Topic> --type <Type> --title-en "..." --push`
+Create a project:  `python3 _scripts/new_project.py <Topic> --type <Type> --title-en "..." --push`
 Commit messages: English, imperative mood (e.g. "Add project X", "Update literature matrix").

@@ -1,5 +1,6 @@
 ---
 ref: 13
+ref_dc: 13
 title: "Understanding the impact of persistence and propagation on the Age of Information of broadcast traffic in 5G NR-V2X sidelink communications"
 authors: "Rolich, Turcanu, Vinel, Baiocchi"
 year: 2024
@@ -8,7 +9,7 @@ doi: "10.1016/j.comnet.2024.110503"
 url: "https://doi.org/10.1016/j.comnet.2024.110503"
 citekey: "rolichUnderstandingImpactPersistence2024"
 zotero: "zotero://select/items/@rolichUnderstandingImpactPersistence2024"
-group: "04_AoI_DoTuoiThongTin"
+group: "04_AoI_AgeOfInformation"
 type: "paper"
 status: "to-read"
 priority: "high"
@@ -33,7 +34,7 @@ chapter: []
 # [13] Understanding the impact of persistence and propagation on the Age of Information of broadcast traffic in 5G NR-V2X sidelink communications
 
 > Rolich, Turcanu, Vinel, Baiocchi (2024). *Computer Networks*. [DOI](https://doi.org/10.1016/j.comnet.2024.110503)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/04_AoI_DoTuoiThongTin/13_Rolich_2024_AoI-Persistence-Propagation.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/04_AoI_AgeOfInformation/13_Rolich_2024_AoI-Persistence-Propagation.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

@@ -1,5 +1,6 @@
 ---
 ref: 36
+ref_dc: 24
 title: "Real-time status: How often should one update?"
 authors: "Kaul, Yates, Gruteser"
 year: 2012
@@ -8,7 +9,7 @@ doi: "10.1109/INFCOM.2012.6195689"
 url: "https://doi.org/10.1109/INFCOM.2012.6195689"
 citekey: "kaulRealtimeStatusHow2012"
 zotero: "zotero://select/items/@kaulRealtimeStatusHow2012"
-group: "04_AoI_DoTuoiThongTin"
+group: "04_AoI_AgeOfInformation"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +34,7 @@ chapter: []
 # [36] Real-time status: How often should one update?
 
 > Kaul, Yates, Gruteser (2012). *IEEE INFOCOM 2012*. [DOI](https://doi.org/10.1109/INFCOM.2012.6195689)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/04_AoI_DoTuoiThongTin/36_Kaul_2012_Real-Time-Status.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/04_AoI_AgeOfInformation/36_Kaul_2012_Real-Time-Status.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

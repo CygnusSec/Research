@@ -2,7 +2,7 @@
 """
 Tạo Literature Matrix có liên kết cho 41 tài liệu NR-V2X Mode 2 (dùng với Obsidian + Dataview).
 
-Cách chạy (đứng ở thư mục chứa folder Research/):
+Cách chạy (ở thư mục gốc vault Research/; đường dẫn tự tính theo vị trí script):
     python tao_ma_tran.py          # tạo ghi chú + khái niệm + ma trận + xuất CSV
     python tao_ma_tran.py --csv    # chỉ xuất lại CSV từ ghi chú (sau khi bạn đã điền)
 
@@ -21,22 +21,22 @@ import csv
 import json
 from pathlib import Path
 
-VAULT = Path("Research")
+VAULT = Path(__file__).resolve().parent.parent
 NOTES = "02_Knowledge-Base/Paper-Notes"
 CONCEPTS = "02_Knowledge-Base/Concepts"
 RQ = "02_Knowledge-Base/Research-Questions"
 LITREV = "01_Projects/NR-Sidelink-Mode2-Thesis/01_Literature-Review"
-PDF_BASE = "00_Inbox/NR-V2X_41TaiLieu"
+PDF_BASE = "00_Inbox/NR-V2X_41Papers"
 
 GROUPS = {
-    "01": "01_TongQuan_Survey",
-    "02": "02_MoPhong_DanhGiaHieuNang",
-    "03": "03_LapLich_SPS_ReEvaluation",
-    "04": "04_AoI_DoTuoiThongTin",
-    "05": "05_CaiTien_CapPhatTaiNguyen",
-    "06": "06_TieuChuan_3GPP_ETSI",
-    "07": "07_PhuongPhapLuan_ThongKe",
-    "08": "08_Khac",
+    "01": "01_Overview_Survey",
+    "02": "02_Simulation_Evaluation",
+    "03": "03_Scheduling_SPS_ReEvaluation",
+    "04": "04_AoI_AgeOfInformation",
+    "05": "05_ResourceAllocation_Improvements",
+    "06": "06_Standards_3GPP_ETSI",
+    "07": "07_Methodology_Statistics",
+    "08": "08_Other",
 }
 
 # Khái niệm: tên ghi chú -> mô tả ngắn
