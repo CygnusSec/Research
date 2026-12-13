@@ -8,7 +8,7 @@ tags: [nguon]
 
 5G NR (Dahlman, 2020) — Ch. 23 Sidelink Communication
 
-**Khái niệm trong nguồn này:** [[SPS]] · [[Sidelink]] · [[PC5]] · [[Resource pool]] · [[Subchannel]] · [[PSCCH]] · [[PSSCH]] · [[PSFCH]] · [[S-SSB]] · [[SCI]] · [[Mode 1]] · [[Mode 2]] · [[Sensing-Exclusion|Cảm nhận tài nguyên]] · [[RSRP]] · [[Bo-dem-tai-lua-chon|Bộ đếm tái lựa chọn]] · [[RRI]] · [[Collision-Interference|Xung đột tài nguyên]] · [[Half-duplex]]
+**Khái niệm trong nguồn này:** [[SPS]] · [[Sidelink]] · [[PC5]] · [[Resource pool]] · [[Subchannel]] · [[PSCCH]] · [[PSSCH]] · [[PSFCH]] · [[S-SSB]] · [[SCI]] · [[Mode 1]] · [[Mode 2]] · [[Sensing-Exclusion|Cảm nhận tài nguyên]] · [[RSRP]] · [[Reselection-Counter|Bộ đếm tái lựa chọn]] · [[RRI]] · [[Collision-Interference|Xung đột tài nguyên]] · [[Half-duplex]]
 
 ## Ghi chú lượt 1 (đọc nhanh)
 - 

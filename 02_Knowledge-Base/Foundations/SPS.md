@@ -5,7 +5,7 @@ tuan: 6
 ---
 # SPS
 
-**Gặp lần đầu ở:** [[Tuần 06]]
+**Gặp lần đầu ở:** [[Week 06]]
 
 **Định nghĩa (lời của mình):**
 
@@ -13,7 +13,7 @@ tuan: 6
 **Vì sao quan trọng với đề tài:**
 
 
-**Liên quan:** [[Configured grant]] · [[Bo-dem-tai-lua-chon|Bộ đếm tái lựa chọn]] · [[Xac-suat-giu-p|Xác suất giữ tài nguyên p]] · [[RRI]] · [[CAM]]
+**Liên quan:** [[Configured grant]] · [[Reselection-Counter|Bộ đếm tái lựa chọn]] · [[Resource-Keep-Probability-p|Xác suất giữ tài nguyên p]] · [[RRI]] · [[CAM]]
 
 **Nguồn:** [[Dahlman Ch.14]] · [[Dahlman Ch.23]] · [[03_3GPP_2021_TS38321-v16.6.0|TS 38.321]]
 

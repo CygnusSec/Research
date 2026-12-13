@@ -5,7 +5,7 @@ tuan: 7
 ---
 # SCI
 
-**Gặp lần đầu ở:** [[Tuần 07]]
+**Gặp lần đầu ở:** [[Week 07]]
 
 **Định nghĩa (lời của mình):**
 

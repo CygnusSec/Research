@@ -5,7 +5,7 @@ tuan: 5
 ---
 # DCI
 
-**Gặp lần đầu ở:** [[Tuần 05]]
+**Gặp lần đầu ở:** [[Week 05]]
 
 **Định nghĩa (lời của mình):**
 

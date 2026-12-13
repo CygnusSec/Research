@@ -19,7 +19,7 @@ SORT ref ASC
 ```
 
 ## Tự giải thích (lời của mình)
-**Gặp lần đầu ở:** [[Tuần 08]]
+**Gặp lần đầu ở:** [[Week 08]]
 
 **Định nghĩa (lời của mình):**
 

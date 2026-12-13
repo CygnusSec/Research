@@ -5,7 +5,7 @@ tuan: 6
 ---
 # Configured grant
 
-**Gặp lần đầu ở:** [[Tuần 06]]
+**Gặp lần đầu ở:** [[Week 06]]
 
 **Định nghĩa (lời của mình):**
 
@@ -13,7 +13,7 @@ tuan: 6
 **Vì sao quan trọng với đề tài:**
 
 
-**Liên quan:** [[SPS]] · [[Lập lịch động]]
+**Liên quan:** [[SPS]] · [[Dynamic scheduling basics]]
 
 **Nguồn:** [[Dahlman Ch.14]]
 

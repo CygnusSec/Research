@@ -5,7 +5,7 @@ tuan: 8
 ---
 # Mode 1
 
-**Gặp lần đầu ở:** [[Tuần 08]]
+**Gặp lần đầu ở:** [[Week 08]]
 
 **Định nghĩa (lời của mình):**
 

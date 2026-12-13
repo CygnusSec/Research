@@ -8,8 +8,8 @@ period: "01/03/2027–15/04/2027"
 - **Mục tiêu:** MT2, MT3
 - **Thời gian:** 01/03/2027–15/04/2027
 - **Câu hỏi / giả thuyết:** [[Q1]] · [[Q2]] (phần khả thi)
-- **Khái niệm & phương pháp:** [[Thoi-gian-tiep-xuc-du-bao]] · [[Chi-bao-tiep-xuc]] · [[Xac-suat-giu-p]] · [[Thiet-ke-lien-tang]]
-- **Luận điểm sử dụng:** [[LD10 - Hai thang thời gian tương đương|LD10]] · [[LD12 - UE tự điều chỉnh p chưa được chuẩn hóa|LD12]] · [[LD13 - Cơ chế là thiết kế liên tầng|LD13]]
+- **Khái niệm & phương pháp:** [[Predicted-Contact-Time]] · [[Contact-Indicator]] · [[Resource-Keep-Probability-p]] · [[Cross-Layer-Design]]
+- **Luận điểm sử dụng:** [[LD10 - Two comparable time scales|LD10]] · [[LD12 - UE-side p adaptation is not standardized|LD12]] · [[LD13 - The mechanism is a cross-layer design|LD13]]
 
 ## Công việc (đề cương 20/11/2026)
 - [ ] Khảo sát ảnh hưởng của các điều kiện di động, trước hết với cấu hình giữ tài nguyên cố định làm mốc (trả lời [[Q1]])

@@ -5,7 +5,7 @@ tuan: 2
 ---
 # Resource Block
 
-**Gặp lần đầu ở:** [[Tuần 02]]
+**Gặp lần đầu ở:** [[Week 02]]
 
 **Định nghĩa (lời của mình):**
 

@@ -5,7 +5,7 @@ tuan: 3
 ---
 # Numerology
 
-**Gặp lần đầu ở:** [[Tuần 03]]
+**Gặp lần đầu ở:** [[Week 03]]
 
 **Định nghĩa (lời của mình):**
 

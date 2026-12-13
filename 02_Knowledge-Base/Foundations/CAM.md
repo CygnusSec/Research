@@ -5,7 +5,7 @@ tuan: 6
 ---
 # CAM
 
-**Gặp lần đầu ở:** [[Tuần 06]]
+**Gặp lần đầu ở:** [[Week 06]]
 
 **Định nghĩa (lời của mình):**
 

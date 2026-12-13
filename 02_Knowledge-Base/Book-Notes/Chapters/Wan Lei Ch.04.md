@@ -8,7 +8,7 @@ tags: [nguon]
 
 5G System Design (Wan Lei, 2021) — Ch. 4 5G Procedure, RAN Architecture, and Protocol
 
-**Khái niệm trong nguồn này:** [[Ngăn xếp giao thức NR]]
+**Khái niệm trong nguồn này:** [[NR protocol stack]]
 
 ## Ghi chú lượt 1 (đọc nhanh)
 - 

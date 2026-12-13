@@ -5,7 +5,7 @@ tuan: 7
 ---
 # PC5
 
-**Gặp lần đầu ở:** [[Tuần 07]]
+**Gặp lần đầu ở:** [[Week 07]]
 
 **Định nghĩa (lời của mình):**
 PC5 là một giao thức liên lạc trực tiếp giữa hai thực thể. PC5 được hiểu là giao diện truyền thông logic cho các dịch vụ V2X giữa 2 thực thể

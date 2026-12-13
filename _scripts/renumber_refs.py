@@ -100,18 +100,18 @@ def update_text(text, path):
 def patch_script(name, text):
     """Rewrite embedded reference numbers in the thesis scripts."""
     m = lambda n: MAP[int(n)] if int(n) in MAP else int(n)
-    if name in ("tai_tai_lieu.py", "kiem_tra_tai_lieu.py", "tao_ma_tran.py"):
+    if name in ("download_papers.py", "check_papers.py", "make_matrix.py"):
         # tuples:  (N, "GG", "Stem", ...
         text = re.sub(r'^(\s*)\((\d+), "(\d\d)", "', lambda g: f'{g.group(1)}({m(g.group(2))}, "{g.group(3)}", "', text, flags=re.M)
-    if name == "tao_tri_thuc.py":
+    if name == "make_knowledge.py":
         # STEM dict keys  N: "Stem"
         stems = "|".join(re.escape(s) for s in STEM.values())
         text = re.sub(rf'(?<![\w"])(\d+): "({stems})"', lambda g: f'{m(g.group(1))}: "{g.group(2)}"', text)
         # integer lists [a, b, c] (reference lists of claims / concepts / methods)
         text = re.sub(r"\[(\d+(?:, \d+)*)\]", lambda g: "[" + ", ".join(str(m(x)) for x in g.group(1).split(", ")) + "]", text)
-    if name == "tao_mindmap.py":
+    if name == "make_mindmap.py":
         text = re.sub(r"P\((\d+(?:, \d+)*)\)", lambda g: "P(" + ", ".join(str(m(x)) for x in g.group(1).split(", ")) + ")", text)
-    if name == "tao_canvas.py":
+    if name == "make_canvas.py":
         text = re.sub(r'(?<=[{ ])(\d+): "(\d\d)"', lambda g: f'{m(g.group(1))}: "{g.group(2)}"', text)
     return text
 
@@ -230,7 +230,7 @@ def main():
     print("\nXong. Tiếp theo:")
     print("  - Mở Zotero, mở thử vài PDF")
     print("  - Mở Obsidian, kiểm tra Literature-Matrix, Bản đồ đề tài, Mindmap")
-    print("  - python3 _scripts/kiem_tra_tai_lieu.py")
+    print("  - python3 _scripts/check_papers.py")
     print('  - cd Research && git add -A && git commit -m "Renumber references to match updated bibliography" && git push')
 
 

@@ -8,8 +8,8 @@ period: "01/01/2027–28/02/2027"
 - **Mục tiêu:** MT1
 - **Thời gian:** 01/01/2027–28/02/2027
 - **Câu hỏi / giả thuyết:** —
-- **Khái niệm & phương pháp:** [[Kiem-chung-mo-hinh]] · [[Kich-ban-di-dong]] · [[Ty-le-thong-tin-du-moi]] · [[Pham-vi-danh-gia]] · [[Nguong-do-moi]]
-- **Luận điểm sử dụng:** [[LD03 - Kết quả Mode 2 phụ thuộc mô hình và cấu hình|LD03]] · [[LD17 - Mô phỏng mức hệ thống là phương pháp đánh giá chuẩn|LD17]]
+- **Khái niệm & phương pháp:** [[Model-Validation]] · [[Mobility-Scenarios]] · [[Fresh-Info-Ratio]] · [[Evaluation-Scope]] · [[Freshness-Threshold]]
+- **Luận điểm sử dụng:** [[LD03 - Mode 2 results depend on model and configuration|LD03]] · [[LD17 - System-level simulation is the standard evaluation method|LD17]]
 
 ## Công việc (đề cương 20/11/2026)
 - [ ] Xây dựng mô hình Mode 2 theo cấu hình tham chiếu đã công bố [1]

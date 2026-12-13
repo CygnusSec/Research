@@ -8,7 +8,7 @@ tags: [nguon]
 
 5G NR (Dahlman, 2020) — Ch. 6 Radio-Interface Architecture
 
-**Khái niệm trong nguồn này:** [[Ngăn xếp giao thức NR]]
+**Khái niệm trong nguồn này:** [[NR protocol stack]]
 
 ## Ghi chú lượt 1 (đọc nhanh)
 - 
