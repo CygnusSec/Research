@@ -2,18 +2,18 @@
 """
 Dựng mạng tri thức cho luận văn
 "Nghiên cứu cơ chế duy trì liên lạc thích nghi theo tính di động giữa các UE trong mạng 5G NR Sidelink Mode 2"
-trong vault Obsidian (DylanTran_Work). Dữ liệu lấy từ Đề cương UpdateV3.
+trong vault Obsidian (gốc = Research/). Dữ liệu lấy từ Đề cương UpdateV3, cập nhật theo đề cương 20/11/2026.
 
-Cách chạy (ở thư mục DylanTran_Work, nơi chứa Research/):
+Cách chạy (ở thư mục gốc vault Research/):
     python3 tao_tri_thuc.py
 
 Không ghi đè ghi chú đã có. Riêng H1.md / H2.md: chỉ điền phần "Phát biểu" nếu còn để trống.
 """
 from pathlib import Path
 
-R = Path("Research")
+R = Path(__file__).resolve().parent.parent
 KB = R / "02_Knowledge-Base"
-PAPERS_DV = "Research/02_Knowledge-Base/Paper-Notes"
+PAPERS_DV = "02_Knowledge-Base/Paper-Notes"
 DIR_CLAIM = KB / "Research-Synthesis"
 DIR_CONCEPT = KB / "Concepts"
 DIR_METHOD = KB / "Methodologies"
@@ -79,7 +79,7 @@ CLAIMS = [
      "Các hướng gần nhất can thiệp vào tái đánh giá [15], [16], RRI [17], cửa sổ lựa chọn SPS theo vận tốc trong V2I [20], khoảng cách tái sử dụng [19] — không trực tiếp điều chỉnh p theo tiếp xúc.",
      [15, 16, 17, 20, 19], "định vị đóng góp", "6.1, Bảng 1", ["LD09"], ["Re-Evaluation", "Resource-Reselection"]),
     ("LD09", "KHOẢNG TRỐNG - vận tốc tương đối biến thiên",
-     "Trong phạm vi các công trình ở Bảng 1, chưa có công trình nào đánh giá trong điều kiện vận tốc tương đối giữa các UE biến thiên theo thời gian; khoảng trống cần kiểm chứng là dùng thời gian tiếp xúc dự báo từ thông tin di động cục bộ để điều chỉnh p.",
+     "Trong phạm vi các công trình ở Bảng 1, ảnh hưởng của di động tương đối biến thiên theo thời gian đến hiệu quả duy trì tài nguyên và độ mới thông tin giữa các UE chưa được làm rõ trong những điều kiện mô phỏng xác định. Dùng thông tin di động cục bộ (ví dụ thời gian tiếp xúc dự báo) để điều chỉnh cơ chế là một hướng cần đánh giá tính khả thi.",
      [1, 18, 17, 20], "khoảng trống", "6.1, 6.3", ["Q1", "Q2"], ["Thoi-gian-tiep-xuc-du-bao", "Kich-ban-di-dong"]),
     ("LD10", "Hai thang thời gian tương đương",
      "Bộ đếm tái lựa chọn 5–15 chu kỳ; với RRI 100 ms và p lớn một tài nguyên có thể giữ nhiều giây; trong vài giây đó hai xe chênh vài chục km/h dịch chuyển tương đối cùng bậc khoảng cách giữa hai xe liên tiếp trong cấu hình của [1].",
@@ -124,13 +124,13 @@ CONCEPTS = {
         "Máy thu luôn có thông tin trạng thái **đủ mới** của UE nguồn trong suốt thời gian hai UE còn ở gần nhau. Vì truyền quảng bá không thiết lập kết nối riêng, *không* mang nghĩa duy trì kết nối hay chuyển giao.",
         [], ["Ty-le-thong-tin-du-moi", "AoI"]),
     "Xac-suat-giu-p": ("Xác suất giữ tài nguyên p (sl-ProbResourceKeep)",
-        "Khi bộ đếm tái lựa chọn về 0, UE giữ tài nguyên cũ với xác suất p hoặc chọn mới. Hiện p là tham số cấu hình cố định. **Đây là biến điều khiển duy nhất của đề tài**; chỉ dùng tập giá trị TS 38.331 cho phép.",
+        "Khi bộ đếm tái lựa chọn về 0, UE giữ tài nguyên cũ với xác suất p hoặc chọn mới. Hiện p là tham số cấu hình cố định. **Là tham số trung tâm của cơ chế nền được khảo sát.** Điều chỉnh p là một hướng thích nghi tiềm năng, không phải phương án bắt buộc (đề cương mục 8). Mọi điều chỉnh chỉ dùng tập giá trị TS 38.331 cho phép.",
         [1, 3, 5], ["Bo-dem-tai-lua-chon", "Resource-Reselection", "SB-SPS"]),
     "Bo-dem-tai-lua-chon": ("Bộ đếm tái lựa chọn (SL_RESOURCE_RESELECTION_COUNTER)",
         "Đặt bằng số nguyên ngẫu nhiên khi chọn tài nguyên (5–15 chu kỳ với RRI 100 ms), giảm sau mỗi chu kỳ phát; về 0 thì ra quyết định giữ/tái lựa chọn.",
         [3], ["Xac-suat-giu-p"]),
     "Thoi-gian-tiep-xuc-du-bao": ("Thời gian tiếp xúc dự báo",
-        "Thời gian còn lại mà láng giềng ở trong phạm vi đánh giá, dự báo từ vị trí, vận tốc và dấu thời gian trong bản tin trạng thái. **Đầu vào của cơ chế đề xuất.**",
+        "Thời gian còn lại mà láng giềng ở trong phạm vi đánh giá, dự báo từ vị trí, vận tốc và dấu thời gian trong bản tin trạng thái. **Một nguồn đầu vào tiềm năng cho hướng thích nghi; chưa phải phương án bắt buộc (đề cương mục 8).**",
         [38, 35], ["Mobility", "Pham-vi-danh-gia", "Chi-bao-tiep-xuc"]),
     "Chi-bao-tiep-xuc": ("Chỉ báo mức độ sắp rời phạm vi của tập láng giềng",
         "Tổng hợp từ thời gian tiếp xúc dự báo của các láng giềng, rồi ánh xạ sang p. Cách lọc, dạng chỉ báo, chiều ánh xạ và tham số **xác định từ khảo sát ở ND3, không giả định trước**. Không có láng giềng hợp lệ → p dự phòng.",
@@ -172,42 +172,42 @@ RQS = {
         "Khi tính di động tương đối giữa các UE thay đổi theo thời gian, độ mới của thông tin nhận được thay đổi như thế nào dưới cơ chế giữ tài nguyên với xác suất cố định?",
         "MT2", ["ND3"], []),
     "Q2": ("Câu hỏi 2",
-        "Một quy tắc điều chỉnh xác suất giữ tài nguyên theo thời gian tiếp xúc dự báo từ thông tin cục bộ có duy trì liên lạc tốt hơn xác suất giữ cố định được chọn tốt hay không, và trong những điều kiện nào?",
-        "MT4", ["ND4"], ["H1", "H2"]),
+        "Những hướng thích nghi nào cho cơ chế lựa chọn, duy trì tài nguyên là khả thi khi chỉ dùng thông tin quan sát được tại UE (vị trí, vận tốc, trạng thái liên lạc; ví dụ thời gian tiếp xúc dự báo hay điều chỉnh xác suất giữ)? Nếu chọn được một phương án, nó có cải thiện độ mới thông tin so với cấu hình giữ tài nguyên cố định không, và trong điều kiện nào?",
+        "MT3, MT4", ["ND3", "ND4"], ["H1", "H2"]),
 }
 HYP = {
-    "H1": ("Khi di động thay đổi theo thời gian, quy tắc thích nghi làm **tăng tỷ lệ thời gian máy thu có thông tin đủ mới** so với xác suất giữ cố định.",
+    "H1": ("Khi di động thay đổi theo thời gian, phương án thích nghi được chọn làm **tăng tỷ lệ thời gian máy thu có thông tin đủ mới** so với xác suất giữ cố định.",
            "Kịch bản thay đổi vận tốc (bắt buộc); vượt, chuyển làn (nếu đủ thời gian)"),
-    "H2": ("Khi các UE không có di động tương đối, quy tắc thích nghi **không làm giảm chỉ tiêu này quá một biên không thua kém** định trước.",
+    "H2": ("Khi các UE không có di động tương đối, phương án thích nghi được chọn **không làm giảm chỉ tiêu này quá một biên không thua kém** định trước.",
            "Kịch bản vận tốc ổn định"),
 }
 
 CONTENTS = {
     "ND1": ("Tổng quan và cơ sở lý thuyết", "MT1", "01/01/2027–15/02/2027", [],
         ["Tổng quan NR V2X Mode 2, cơ chế lựa chọn và giữ tài nguyên, các hướng cải tiến; xác định khoảng trống",
-         "Nghiên cứu thủ tục sensing và SPS theo 3GPP; phân tích vai trò của p",
-         "Nghiên cứu khái niệm nền: tuổi thông tin, thời gian tiếp xúc, phương pháp đánh giá V2X"],
+         "Nghiên cứu thủ tục lựa chọn tài nguyên dựa trên cảm nhận và SPS theo 3GPP; phân tích vai trò của xác suất giữ tài nguyên",
+         "Nghiên cứu khái niệm và chỉ tiêu nền: độ mới thông tin, đặc trưng di động tương đối (có thể gồm thời gian tiếp xúc), phương pháp đánh giá V2X"],
         ["SB-SPS", "Sensing-Exclusion", "Xac-suat-giu-p", "Bo-dem-tai-lua-chon", "AoI", "Thoi-gian-tiep-xuc-du-bao"],
         ["LD19", "LD01", "LD05", "LD07", "LD08", "LD09"]),
     "ND2": ("Xây dựng và kiểm chứng mô hình mô phỏng", "MT1", "01/01/2027–28/02/2027", [],
-        ["Xây dựng mô hình Mode 2 theo cấu hình tham chiếu [1]",
-         "Kiểm chứng: tái hiện một kết quả đã công bố của [1]",
+        ["Xây dựng mô hình Mode 2 theo cấu hình tham chiếu đã công bố [1]",
+         "Kiểm chứng: tái hiện ít nhất một kết quả đã công bố của [1]; phân tích sai khác và giới hạn trước khi dùng tiếp",
          "Bổ sung kịch bản di động thay đổi theo thời gian",
-         "Định nghĩa và hiện thực chỉ tiêu tỷ lệ thông tin đủ mới",
-         "Xác lập phạm vi tính và ngưỡng độ mới"],
+         "Xây dựng và kiểm tra riêng bộ đo tỷ lệ thời gian có thông tin đủ mới, kèm chỉ tiêu nhận gói; xác định rõ trường hợp chưa nhận được bản tin hợp lệ",
+         "Chốt phạm vi đánh giá và ngưỡng độ mới trước đánh giá chính thức; tách dữ liệu chọn tham số khỏi dữ liệu đánh giá"],
         ["Kiem-chung-mo-hinh", "Kich-ban-di-dong", "Ty-le-thong-tin-du-moi", "Pham-vi-danh-gia", "Nguong-do-moi"],
         ["LD03", "LD17"]),
-    "ND3": ("Khảo sát ảnh hưởng của di động và đề xuất cơ chế thích nghi", "MT2, MT3", "01/03/2027–15/04/2027", ["Q1"],
-        ["Khảo sát p cố định trong các điều kiện di động (trả lời Q1)",
-         "Kiểm tra giá trị của chỉ báo tiếp xúc",
-         "Xây dựng chuỗi xử lý tại UE: bản tin láng giềng → thời gian tiếp xúc dự báo → chỉ báo",
-         "Ánh xạ chỉ báo sang p trong tập giá trị chuẩn cho phép; p dự phòng khi không có láng giềng"],
+    "ND3": ("Khảo sát ảnh hưởng của tính di động và khả năng thích nghi của cơ chế duy trì tài nguyên", "MT2, MT3", "01/03/2027–15/04/2027", ["Q1"],
+        ["Khảo sát ảnh hưởng của các điều kiện di động, trước hết với cấu hình giữ tài nguyên cố định làm mốc (trả lời [[Q1]])",
+         "Phân tích liên hệ giữa đặc trưng di động tương đối, trạng thái liên lạc và hiệu quả lựa chọn, duy trì tài nguyên",
+         "Khảo sát các hướng thích nghi; đánh giá khả thi theo thông tin đầu vào cần có, khả năng hiện thực, mức can thiệp vào cơ chế và điều kiện áp dụng. Thời gian tiếp xúc dự báo và điều chỉnh p là hướng có thể xét, không bắt buộc",
+         "Tổng hợp, chọn phương án để đánh giá sâu nếu đủ điều kiện; nếu chưa khả thi, làm rõ nguyên nhân và giới hạn (trả lời phần khả thi của [[Q2]])"],
         ["Thoi-gian-tiep-xuc-du-bao", "Chi-bao-tiep-xuc", "Xac-suat-giu-p", "Thiet-ke-lien-tang"],
         ["LD10", "LD12", "LD13"]),
-    "ND4": ("Đánh giá cơ chế đề xuất và định hướng cải tiến", "MT4", "16/04/2027–31/05/2027", ["Q2", "H1", "H2"],
-        ["So sánh với phương án đối chứng trong các điều kiện di động (trả lời Q2)",
-         "Phân tích điều kiện có lợi, không có lợi và chi phí",
-         "Đề xuất định hướng cải tiến"],
+    "ND4": ("Đánh giá kết quả nghiên cứu và đề xuất định hướng cải tiến", "MT4", "16/04/2027–31/05/2027", ["Q2", "H1", "H2"],
+        ["Đánh giá định lượng ảnh hưởng của điều kiện di động bằng cấu hình tham chiếu và chỉ tiêu thống nhất",
+         "Nếu có phương án thích nghi đủ cơ sở: mô phỏng có đối chứng, đánh giá tác động, ưu nhược điểm và chi phí ([[Q2]], [[H1]], [[H2]])",
+         "Tổng hợp kết quả, phân tích phạm vi áp dụng và giới hạn; đề xuất định hướng cải tiến dựa trên bằng chứng"],
         ["Phuong-an-doi-chung", "Thiet-ke-thuc-nghiem", "Bien-khong-thua-kem", "Ty-le-thong-tin-du-moi"],
         ["LD18"]),
 }
@@ -238,7 +238,7 @@ SORT ref ASC
 
 USED_BY_DV = """```dataview
 LIST
-FROM [[]] AND !"Research/02_Knowledge-Base/Paper-Notes"
+FROM [[]] AND !"02_Knowledge-Base/Paper-Notes"
 SORT file.name ASC
 ```"""
 
@@ -362,19 +362,20 @@ type: moc
 
 **Nghiên cứu cơ chế duy trì liên lạc thích nghi theo tính di động giữa các UE trong mạng 5G NR Sidelink Mode 2**
 
-Định nghĩa trung tâm: [[Duy-tri-lien-lac]] · Biến điều khiển: [[Xac-suat-giu-p]] · Đầu vào: [[Thoi-gian-tiep-xuc-du-bao]] · Chỉ tiêu: [[Ty-le-thong-tin-du-moi]]
+Định nghĩa trung tâm: [[Duy-tri-lien-lac]] · Cơ chế nền: [[Xac-suat-giu-p]] cố định · Hướng thích nghi tiềm năng (không bắt buộc): [[Thoi-gian-tiep-xuc-du-bao]], điều chỉnh p · Chỉ tiêu: [[Ty-le-thong-tin-du-moi]]
 
 ```mermaid
 flowchart TD
   ND1["ND1: Tổng quan & lý thuyết"] --> GAP["LD09: Khoảng trống<br/>vận tốc tương đối biến thiên"]
   LIT["Luận điểm LD01–LD08"] --> GAP
   GAP --> Q1["Q1: Di động thay đổi ảnh hưởng<br/>độ mới thông tin dưới p cố định?"]
-  GAP --> Q2["Q2: p thích nghi theo thời gian tiếp xúc<br/>có tốt hơn p cố định?"]
-  Q2 --> H1["H1: Tăng tỷ lệ thông tin đủ mới<br/>khi di động thay đổi"]
-  Q2 --> H2["H2: Không thua kém quá biên<br/>khi không di động tương đối"]
+  GAP --> Q2["Q2: Hướng thích nghi nào khả thi,<br/>có cải thiện so với p cố định?"]
+  Q2 -.->|nếu chọn được phương án| H1["H1: Tăng tỷ lệ thông tin đủ mới<br/>khi di động thay đổi"]
+  Q2 -.->|nếu chọn được phương án| H2["H2: Không thua kém quá biên<br/>khi không di động tương đối"]
   ND2["ND2: Mô hình, kiểm chứng, chỉ tiêu"] --> ND3
-  Q1 --> ND3["ND3: Khảo sát & đề xuất cơ chế"]
-  ND3 --> ND4["ND4: Đánh giá so với đối chứng"]
+  Q1 --> ND3["ND3: Khảo sát & đánh giá khả thi"]
+  Q2 --> ND3
+  ND3 --> ND4["ND4: Đánh giá & định hướng cải tiến"]
   H1 --> ND4
   H2 --> ND4
   ND2 --> M["Chỉ tiêu: tỷ lệ thời gian<br/>thông tin đủ mới"]
@@ -383,10 +384,10 @@ flowchart TD
 ```
 
 ## Mục tiêu
-- **MT1** Cơ sở lý thuyết & mô hình mô phỏng đã kiểm chứng → [[ND1]], [[ND2]]
-- **MT2** Ảnh hưởng của di động thay đổi đến hiệu quả giữ tài nguyên → [[Q1]], [[ND3]]
-- **MT3** Đề xuất cơ chế điều chỉnh p theo thời gian tiếp xúc dự báo → [[ND3]]
-- **MT4** Đánh giá so với đối chứng, xác định điều kiện áp dụng → [[Q2]], [[H1]], [[H2]], [[ND4]]
+- **MT1** Xác lập cơ sở lý thuyết về lựa chọn và duy trì tài nguyên; xây dựng và kiểm tra mô hình mô phỏng → [[ND1]], [[ND2]]
+- **MT2** Khảo sát, phân tích ảnh hưởng của điều kiện di động đến hiệu quả lựa chọn, duy trì tài nguyên và độ mới thông tin → [[Q1]], [[ND3]]
+- **MT3** Đánh giá tính khả thi của các hướng thích nghi (ví dụ thời gian tiếp xúc dự báo, điều chỉnh p), làm cơ sở chọn phương án → [[Q2]], [[ND3]]
+- **MT4** Đánh giá kết quả khảo sát và phương án được chọn (nếu có); xác định khả năng áp dụng, giới hạn, định hướng cải tiến → [[Q2]], [[H1]], [[H2]], [[ND4]]
 
 ## Câu hỏi & giả thuyết
 [[Q1]] · [[Q2]] · [[H1]] · [[H2]]
@@ -397,7 +398,7 @@ flowchart TD
 ## Luận điểm theo vai trò
 ```dataview
 TABLE WITHOUT ID file.link AS "Luận điểm", section AS "Mục", choice(verified, "✅", "⬜") AS "Đã kiểm"
-FROM "Research/02_Knowledge-Base/Research-Synthesis"
+FROM "02_Knowledge-Base/Research-Synthesis"
 WHERE type = "claim"
 GROUP BY role
 ```
@@ -423,7 +424,7 @@ SORT ref ASC
 ## ⚠️ Luận điểm chưa đối chiếu với bài gốc
 ```dataview
 LIST
-FROM "Research/02_Knowledge-Base/Research-Synthesis"
+FROM "02_Knowledge-Base/Research-Synthesis"
 WHERE type = "claim" AND verified != true
 SORT file.name ASC
 ```
@@ -455,7 +456,7 @@ def update_hypothesis(code):
 
 def main():
     if not R.is_dir():
-        print("Không thấy thư mục Research/ - hãy chạy ở thư mục DylanTran_Work")
+        print("Không thấy thư mục Research/ - kiểm tra cấu trúc thư mục Research/")
         return
     n = {"claim": 0, "concept": 0, "method": 0, "rq": 0, "content": 0}
     for c in CLAIMS:

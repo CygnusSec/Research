@@ -2,22 +2,22 @@
 """
 Kiểm tra đã tải đủ 41 tài liệu chưa; chỉ hiện các mục còn thiếu / có vấn đề.
 
-Cách chạy (đứng ở thư mục chứa folder Research/):
+Cách chạy (ở thư mục gốc vault Research/; đường dẫn tự tính theo vị trí script):
     python kiem_tra_tai_lieu.py
-    python kiem_tra_tai_lieu.py --out "đường/dẫn/khác/NR-V2X_41TaiLieu"
+    python kiem_tra_tai_lieu.py --out "đường/dẫn/khác/NR-V2X_41Papers"
 """
 import argparse
 from pathlib import Path
 
 GROUPS = {
-    "01": "01_TongQuan_Survey",
-    "02": "02_MoPhong_DanhGiaHieuNang",
-    "03": "03_LapLich_SPS_ReEvaluation",
-    "04": "04_AoI_DoTuoiThongTin",
-    "05": "05_CaiTien_CapPhatTaiNguyen",
-    "06": "06_TieuChuan_3GPP_ETSI",
-    "07": "07_PhuongPhapLuan_ThongKe",
-    "08": "08_Khac",
+    "01": "01_Overview_Survey",
+    "02": "02_Simulation_Evaluation",
+    "03": "03_Scheduling_SPS_ReEvaluation",
+    "04": "04_AoI_AgeOfInformation",
+    "05": "05_ResourceAllocation_Improvements",
+    "06": "06_Standards_3GPP_ETSI",
+    "07": "07_Methodology_Statistics",
+    "08": "08_Other",
 }
 
 # (số, nhóm, tên file không đuôi, tên gốc, link)
@@ -86,14 +86,14 @@ def check_file(p):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default="Research/00_Inbox/NR-V2X_41TaiLieu")
-    ap.add_argument("--lena", default="Research/01_Projects/NR-Sidelink-Mode2-Thesis/03_Experiments/nr",
+    ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent / "00_Inbox/NR-V2X_41Papers"))
+    ap.add_argument("--lena", default=str(Path(__file__).resolve().parent.parent / "01_Projects/NR-Sidelink-Mode2-Thesis/03_Experiments/nr"),
                     help="Nơi đã git clone 5G-LENA")
     args = ap.parse_args()
     base = Path(args.out)
     if not base.is_dir():
         print(f"Không thấy thư mục: {base.resolve()}")
-        print("Hãy chạy script ở thư mục chứa Research/, hoặc dùng --out để chỉ đường dẫn.")
+        print("Kiểm tra cấu trúc thư mục Research/, hoặc dùng --out để chỉ đường dẫn.")
         return
 
     all_files = [p for p in base.rglob("*") if p.is_file() and p.name != "BAO_CAO_TAI.txt"]

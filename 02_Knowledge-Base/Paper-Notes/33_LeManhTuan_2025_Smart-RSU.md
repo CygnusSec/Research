@@ -1,5 +1,6 @@
 ---
 ref: 33
+ref_dc: 19
 title: "A smart roadside unit with integrated vision and 24 GHz IOT radar for real-time behavior prediction and V2X communication"
 authors: "Lê Mạnh Tuấn, Nguyễn Tiến Việt, Nguyễn Văn Long, Nguyễn Văn Nghĩa, Trần Anh Dũng"
 year: 2025
@@ -8,7 +9,7 @@ doi: "10.54939/1859-1043.j.mst.IITE.2025.35-44"
 url: "https://doi.org/10.54939/1859-1043.j.mst.IITE.2025.35-44"
 citekey: "lemanhtuanSmartRoadsideUnit2025"
 zotero: "zotero://select/items/@lemanhtuanSmartRoadsideUnit2025"
-group: "08_Khac"
+group: "08_Other"
 type: "paper"
 status: "to-read"
 priority: "low"
@@ -33,7 +34,7 @@ chapter: []
 # [33] A smart roadside unit with integrated vision and 24 GHz IOT radar for real-time behavior prediction and V2X communication
 
 > Lê Mạnh Tuấn, Nguyễn Tiến Việt, Nguyễn Văn Long, Nguyễn Văn Nghĩa, Trần Anh Dũng (2025). *Tạp chí NC KH&CN Quân sự (IITE)*. [DOI](https://doi.org/10.54939/1859-1043.j.mst.IITE.2025.35-44)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/08_Khac/33_LeManhTuan_2025_Smart-RSU.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/08_Other/33_LeManhTuan_2025_Smart-RSU.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

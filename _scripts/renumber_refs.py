@@ -10,10 +10,10 @@ Renumber the 41 references of NR-Sidelink-Mode2-Thesis to match the updated bibl
   5. Zotero linked-attachment paths (zotero.sqlite, with automatic backup)
   6. Embedded reference numbers inside the thesis scripts in Research/_scripts
 
-Run from the vault root (DylanTran_Work).  CLOSE Obsidian and Zotero first.
+Run from the vault root (Research/).  CLOSE Obsidian and Zotero first.
 
-    python3 Research/_scripts/renumber_refs.py            # dry run: show what would change
-    python3 Research/_scripts/renumber_refs.py --apply    # do it
+    python3 _scripts/renumber_refs.py            # dry run: show what would change
+    python3 _scripts/renumber_refs.py --apply    # do it
 
 Options:
     --zotero-db PATH   default: ~/Zotero/zotero.sqlite
@@ -26,7 +26,7 @@ import shutil
 import sqlite3
 from pathlib import Path
 
-R = Path("Research")
+R = Path(__file__).resolve().parent.parent
 PAPERS = R / "01_Projects/NR-Sidelink-Mode2-Thesis/Papers"
 NOTES = R / "02_Knowledge-Base/Paper-Notes"
 SCRIPTS = R / "_scripts"
@@ -123,7 +123,7 @@ def main():
     ap.add_argument("--no-zotero", action="store_true")
     a = ap.parse_args()
     if not R.is_dir():
-        print("Không thấy Research/ - hãy chạy ở thư mục DylanTran_Work")
+        print("Không thấy Research/ - kiểm tra cấu trúc thư mục Research/")
         return
 
     print("THỰC HIỆN" if a.apply else "XEM TRƯỚC (thêm --apply để làm thật)")
@@ -230,7 +230,7 @@ def main():
     print("\nXong. Tiếp theo:")
     print("  - Mở Zotero, mở thử vài PDF")
     print("  - Mở Obsidian, kiểm tra Literature-Matrix, Bản đồ đề tài, Mindmap")
-    print("  - python3 Research/_scripts/kiem_tra_tai_lieu.py")
+    print("  - python3 _scripts/kiem_tra_tai_lieu.py")
     print('  - cd Research && git add -A && git commit -m "Renumber references to match updated bibliography" && git push')
 
 

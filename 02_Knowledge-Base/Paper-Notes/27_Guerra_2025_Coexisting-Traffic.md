@@ -8,7 +8,7 @@ doi: "10.1109/ACCESS.2025.3590868"
 url: "https://doi.org/10.1109/ACCESS.2025.3590868"
 citekey: "guerraPerformanceEvaluation5G2025"
 zotero: "zotero://select/items/@guerraPerformanceEvaluation5G2025"
-group: "02_MoPhong_DanhGiaHieuNang"
+group: "02_Simulation_Evaluation"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +33,7 @@ chapter: []
 # [27] Performance Evaluation of 5G New Radio V2X Sidelink for Coexisting Traffic
 
 > Guerra, Luís, Rito (2025). *IEEE Access*. [DOI](https://doi.org/10.1109/ACCESS.2025.3590868)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/02_MoPhong_DanhGiaHieuNang/27_Guerra_2025_Coexisting-Traffic.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/02_Simulation_Evaluation/27_Guerra_2025_Coexisting-Traffic.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

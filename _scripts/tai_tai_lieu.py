@@ -2,15 +2,15 @@
 """
 Tải 41 tài liệu tham khảo NR-V2X Mode 2 và xếp vào thư mục theo nhóm chủ đề.
 
-Cách chạy (đứng ở thư mục chứa folder Research/):
+Cách chạy (ở thư mục gốc vault Research/; đường dẫn tự tính theo vị trí script):
     python tai_tai_lieu.py --email ten_ban@example.com
 
 --email dùng cho Unpaywall (dịch vụ miễn phí tìm bản PDF truy cập mở hợp pháp).
 Không có --email thì script chỉ tải các link trực tiếp đã biết.
 
 Kết quả:
-    Research/00_Inbox/NR-V2X_41TaiLieu/<nhóm>/<số>_<TácGiả>_<Năm>_<TừKhóa>.pdf
-    Research/00_Inbox/NR-V2X_41TaiLieu/BAO_CAO_TAI.txt  (danh sách đã tải / cần tải tay)
+    Research/00_Inbox/NR-V2X_41Papers/<nhóm>/<số>_<TácGiả>_<Năm>_<TừKhóa>.pdf
+    Research/00_Inbox/NR-V2X_41Papers/BAO_CAO_TAI.txt  (danh sách đã tải / cần tải tay)
 """
 import argparse
 import json
@@ -20,14 +20,14 @@ import urllib.request
 from pathlib import Path
 
 GROUPS = {
-    "01": "01_TongQuan_Survey",
-    "02": "02_MoPhong_DanhGiaHieuNang",
-    "03": "03_LapLich_SPS_ReEvaluation",
-    "04": "04_AoI_DoTuoiThongTin",
-    "05": "05_CaiTien_CapPhatTaiNguyen",
-    "06": "06_TieuChuan_3GPP_ETSI",
-    "07": "07_PhuongPhapLuan_ThongKe",
-    "08": "08_Khac",
+    "01": "01_Overview_Survey",
+    "02": "02_Simulation_Evaluation",
+    "03": "03_Scheduling_SPS_ReEvaluation",
+    "04": "04_AoI_AgeOfInformation",
+    "05": "05_ResourceAllocation_Improvements",
+    "06": "06_Standards_3GPP_ETSI",
+    "07": "07_Methodology_Statistics",
+    "08": "08_Other",
 }
 
 ETSI = "https://www.etsi.org/deliver"
@@ -132,7 +132,7 @@ def unpaywall_urls(doi, email):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--email", default="", help="Email cho Unpaywall API")
-    ap.add_argument("--out", default="Research/00_Inbox/NR-V2X_41TaiLieu")
+    ap.add_argument("--out", default=str(Path(__file__).resolve().parent.parent / "00_Inbox/NR-V2X_41Papers"))
     args = ap.parse_args()
 
     base = Path(args.out)

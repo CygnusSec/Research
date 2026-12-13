@@ -9,3 +9,4 @@
 
 # Ngoại lệ: PDF đề cương của chính mình
 !De-cuong/*.pdf
+__pycache__/

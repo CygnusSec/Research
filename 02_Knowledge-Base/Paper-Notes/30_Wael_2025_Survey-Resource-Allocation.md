@@ -8,7 +8,7 @@ doi: "10.1109/OJITS.2025.3584024"
 url: "https://doi.org/10.1109/OJITS.2025.3584024"
 citekey: "binaliwaelLeveraging3GPPFeatures2025"
 zotero: "zotero://select/items/@binaliwaelLeveraging3GPPFeatures2025"
-group: "01_TongQuan_Survey"
+group: "01_Overview_Survey"
 type: "survey"
 status: "to-read"
 priority: "medium"
@@ -33,7 +33,7 @@ chapter: []
 # [30] Leveraging 3GPP Features and Optimization Techniques for 5G NR-V2X Resource Allocation: A Survey
 
 > Wael, Dogheche, Armi, Subekti, Dayoub (2025). *IEEE Open Journal of Intelligent Transportation Systems*. [DOI](https://doi.org/10.1109/OJITS.2025.3584024)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/01_TongQuan_Survey/30_Wael_2025_Survey-Resource-Allocation.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/01_Overview_Survey/30_Wael_2025_Survey-Resource-Allocation.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

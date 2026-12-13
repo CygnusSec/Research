@@ -1,5 +1,6 @@
 ---
 ref: 18
+ref_dc: 16
 title: "AoI-Aware and Persistence-Driven Congestion Control in 5G NR-V2X Sidelink Communications"
 authors: "Rolich, Turcanu, Baiocchi"
 year: 2024
@@ -8,7 +9,7 @@ doi: "10.1109/MedComNet62012.2024.10578132"
 url: "https://doi.org/10.1109/MedComNet62012.2024.10578132"
 citekey: "rolichAoIAwarePersistenceDrivenCongestion2024"
 zotero: "zotero://select/items/@rolichAoIAwarePersistenceDrivenCongestion2024"
-group: "04_AoI_DoTuoiThongTin"
+group: "04_AoI_AgeOfInformation"
 type: "paper"
 status: "to-read"
 priority: "high"
@@ -33,7 +34,7 @@ chapter: []
 # [18] AoI-Aware and Persistence-Driven Congestion Control in 5G NR-V2X Sidelink Communications
 
 > Rolich, Turcanu, Baiocchi (2024). *MedComNet 2024*. [DOI](https://doi.org/10.1109/MedComNet62012.2024.10578132)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/04_AoI_DoTuoiThongTin/18_Rolich_2024_AoI-Congestion-Control.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/04_AoI_AgeOfInformation/18_Rolich_2024_AoI-Congestion-Control.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

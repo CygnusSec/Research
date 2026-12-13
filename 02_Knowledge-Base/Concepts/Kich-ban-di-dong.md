@@ -12,7 +12,7 @@ Cao tốc nhiều làn cùng chiều (TR 37.885), V2V quảng bá một chặng,
 ## Tài liệu nguồn
 ```dataview
 TABLE WITHOUT ID ref AS "#", file.link AS "Tài liệu", status AS "Trạng thái", findings AS "Kết quả chính"
-FROM "Research/02_Knowledge-Base/Paper-Notes"
+FROM "02_Knowledge-Base/Paper-Notes"
 WHERE ref AND contains(this.file.outlinks, file.link)
 SORT ref ASC
 ```
@@ -20,7 +20,7 @@ SORT ref ASC
 ## Được dùng bởi (luận điểm, nội dung, giả thuyết)
 ```dataview
 LIST
-FROM [[]] AND !"Research/02_Knowledge-Base/Paper-Notes"
+FROM [[]] AND !"02_Knowledge-Base/Paper-Notes"
 SORT file.name ASC
 ```
 

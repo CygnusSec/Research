@@ -10,7 +10,7 @@ Tái hiện một kết quả đã công bố của [1] trên ns-3/5G-LENA trư�
 ## Tài liệu nguồn
 ```dataview
 TABLE WITHOUT ID ref AS "#", file.link AS "Tài liệu", status AS "Trạng thái", findings AS "Kết quả chính"
-FROM "Research/02_Knowledge-Base/Paper-Notes"
+FROM "02_Knowledge-Base/Paper-Notes"
 WHERE ref AND contains(this.file.outlinks, file.link)
 SORT ref ASC
 ```
@@ -18,6 +18,6 @@ SORT ref ASC
 ## Được dùng bởi
 ```dataview
 LIST
-FROM [[]] AND !"Research/02_Knowledge-Base/Paper-Notes"
+FROM [[]] AND !"02_Knowledge-Base/Paper-Notes"
 SORT file.name ASC
 ```

@@ -2,18 +2,18 @@
 """
 Tổ chức Research theo đề tài: tri thức dùng chung (02_Knowledge-Base), PDF + dự án tách theo đề tài.
 
-Chạy ở thư mục DylanTran_Work (nơi chứa Research/):
+Chạy ở thư mục gốc vault Research/:
 
   1) Chuyển 41 PDF của đề tài hiện tại vào thư mục đề tài (xem trước, chưa làm gì):
-        python3 Research/_scripts/chia_theo_de_tai.py move
+        python3 _scripts/chia_theo_de_tai.py move
      Thực hiện thật:
-        python3 Research/_scripts/chia_theo_de_tai.py move --apply
+        python3 _scripts/chia_theo_de_tai.py move --apply
 
   2) Tạo khung cho một đề tài mới sau này:
-        python3 Research/_scripts/chia_theo_de_tai.py new Ten-De-Tai-Moi
+        python3 _scripts/chia_theo_de_tai.py new Ten-De-Tai-Moi
 
 Lệnh "move" sẽ:
-  - chuyển Research/00_Inbox/NR-V2X_41TaiLieu/*  ->  Research/01_Projects/NR-Sidelink-Mode2-Thesis/Papers/
+  - chuyển Research/00_Inbox/NR-V2X_41Papers/*  ->  Research/01_Projects/NR-Sidelink-Mode2-Thesis/Papers/
   - sửa mọi liên kết PDF trong ghi chú Obsidian
   - thêm thuộc tính  project: ["[[NR-Sidelink-Mode2-Thesis]]"]  cho ghi chú bài báo, luận điểm, Q/H, ND
   - tạo ghi chú trang chủ đề tài (liệt kê tài liệu, luận điểm của đề tài)
@@ -24,9 +24,9 @@ import re
 import shutil
 from pathlib import Path
 
-R = Path("Research")
+R = Path(__file__).resolve().parent.parent
 PROJECT = "NR-Sidelink-Mode2-Thesis"
-OLD_PDF = "00_Inbox/NR-V2X_41TaiLieu"
+OLD_PDF = "00_Inbox/NR-V2X_41Papers"
 NEW_PDF = f"01_Projects/{PROJECT}/Papers"
 SCRIPTS = R / "_scripts"
 TAGGED_DIRS = ["02_Knowledge-Base/Paper-Notes", "02_Knowledge-Base/Research-Synthesis",
@@ -39,7 +39,7 @@ PROJECT_SUBDIRS = ["Papers", "00_Management/meeting-notes", "01_Literature-Revie
 
 
 def home_note(name, title):
-    pn = "Research/02_Knowledge-Base/Paper-Notes"
+    pn = "02_Knowledge-Base/Paper-Notes"
     return f"""---
 type: project
 status: active
@@ -68,7 +68,7 @@ GROUP BY status
 ## Luận điểm, câu hỏi, giả thuyết, nội dung
 ```dataview
 TABLE WITHOUT ID file.link AS "Ghi chú", type AS "Loại"
-FROM "Research"
+FROM "01_Projects" OR "02_Knowledge-Base"
 WHERE contains(project, [[{name}]]) AND type != "paper" AND type != "survey" AND type != "standard"
   AND type != "book" AND type != "code" AND type != "policy"
 SORT type ASC, file.name ASC
@@ -92,7 +92,7 @@ def add_project_prop(text, name):
 def cmd_move(apply):
     src, dst = R / OLD_PDF, R / NEW_PDF
     if not R.is_dir():
-        print("Không thấy Research/ - hãy chạy ở thư mục DylanTran_Work")
+        print("Không thấy Research/ - kiểm tra cấu trúc thư mục Research/")
         return
     items = sorted(src.iterdir()) if src.is_dir() else []
     mds = [f for f in R.rglob("*.md") if "_scripts" not in f.parts]
@@ -141,7 +141,7 @@ def cmd_move(apply):
                                   "giữa các UE trong mạng 5G NR Sidelink Mode 2"), encoding="utf-8")
 
     for s in scripts:
-        s.write_text(s.read_text(encoding="utf-8").replace(f"Research/{OLD_PDF}", f"Research/{NEW_PDF}")
+        s.write_text(s.read_text(encoding="utf-8").replace(f"{OLD_PDF}", f"{NEW_PDF}")
                      .replace(f'"{OLD_PDF}"', f'"{NEW_PDF}"'), encoding="utf-8")
 
     print(f"\nXong. Đã gắn project cho {tagged} ghi chú.")

@@ -1,6 +1,9 @@
 ---
 type: concept
 scope: thesis
+tags: [khai-niem, chua-xong]
+tuan: 8
+aliases: ["Bộ đếm tái lựa chọn"]
 ---
 # Bộ đếm tái lựa chọn (SL_RESOURCE_RESELECTION_COUNTER)
 
@@ -12,7 +15,7 @@ scope: thesis
 ## Tài liệu nguồn
 ```dataview
 TABLE WITHOUT ID ref AS "#", file.link AS "Tài liệu", status AS "Trạng thái", findings AS "Kết quả chính"
-FROM "Research/02_Knowledge-Base/Paper-Notes"
+FROM "02_Knowledge-Base/Paper-Notes"
 WHERE ref AND contains(this.file.outlinks, file.link)
 SORT ref ASC
 ```
@@ -20,8 +23,26 @@ SORT ref ASC
 ## Được dùng bởi (luận điểm, nội dung, giả thuyết)
 ```dataview
 LIST
-FROM [[]] AND !"Research/02_Knowledge-Base/Paper-Notes"
+FROM [[]] AND !"02_Knowledge-Base/Paper-Notes"
 SORT file.name ASC
 ```
 
 ## Ghi chú của tôi
+
+## Tự giải thích (lời của mình)
+**Gặp lần đầu ở:** [[Tuần 08]]
+
+**Định nghĩa (lời của mình):**
+
+
+**Vì sao quan trọng với đề tài:**
+
+
+**Liên quan (khái niệm nền):** [[SPS]] · [[Xac-suat-giu-p|Xác suất giữ tài nguyên p]] · [[RRI]]
+
+**Nguồn đọc nền:** [[Dahlman Ch.23]] · [[03_3GPP_2021_TS38321-v16.6.0|TS 38.321]] · [[RS_WP_5G-NR-V2X_Stuhlfauth|WP R&S tr. 60]]
+
+**Còn chưa rõ:**
+-
+
+> Viết xong định nghĩa thì đổi tag `chua-xong` thành `da-hieu`.

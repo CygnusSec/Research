@@ -1,5 +1,6 @@
 ---
 ref: 20
+ref_dc: 18
 title: "Enhanced Velocity-Adaptive Scheme: Joint Fair Access and Age of Information Optimization in Vehicular Networks"
 authors: "Xu, Wu, Fan et al."
 year: 2026
@@ -8,7 +9,7 @@ doi: "10.1109/TMC.2025.3617145"
 url: "https://doi.org/10.1109/TMC.2025.3617145"
 citekey: "xuEnhancedVelocityAdaptiveScheme2026"
 zotero: "zotero://select/items/@xuEnhancedVelocityAdaptiveScheme2026"
-group: "04_AoI_DoTuoiThongTin"
+group: "04_AoI_AgeOfInformation"
 type: "paper"
 status: "to-read"
 priority: "high"
@@ -33,7 +34,7 @@ chapter: []
 # [20] Enhanced Velocity-Adaptive Scheme: Joint Fair Access and Age of Information Optimization in Vehicular Networks
 
 > Xu, Wu, Fan et al. (2026). *IEEE Transactions on Mobile Computing*. [DOI](https://doi.org/10.1109/TMC.2025.3617145)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/04_AoI_DoTuoiThongTin/20_Xu_2026_Velocity-Adaptive-AoI.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/04_AoI_AgeOfInformation/20_Xu_2026_Velocity-Adaptive-AoI.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

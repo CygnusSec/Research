@@ -1,5 +1,6 @@
 ---
 ref: 31
+ref_dc: 22
 title: "Towards 6G V2X Sidelink: Survey of Resource Allocation—Mathematical Formulations, Challenges, and Proposed Solutions"
 authors: "Annu, Rajalakshmi"
 year: 2024
@@ -8,7 +9,7 @@ doi: "10.1109/OJVT.2024.3368240"
 url: "https://doi.org/10.1109/OJVT.2024.3368240"
 citekey: "annu6GV2XSidelink2024"
 zotero: "zotero://select/items/@annu6GV2XSidelink2024"
-group: "01_TongQuan_Survey"
+group: "01_Overview_Survey"
 type: "survey"
 status: "to-read"
 priority: "medium"
@@ -33,7 +34,7 @@ chapter: []
 # [31] Towards 6G V2X Sidelink: Survey of Resource Allocation—Mathematical Formulations, Challenges, and Proposed Solutions
 
 > Annu, Rajalakshmi (2024). *IEEE Open Journal of Vehicular Technology*. [DOI](https://doi.org/10.1109/OJVT.2024.3368240)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/01_TongQuan_Survey/31_Annu_2024_Survey-6G-Sidelink.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/01_Overview_Survey/31_Annu_2024_Survey-6G-Sidelink.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

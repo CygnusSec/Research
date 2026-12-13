@@ -1,5 +1,6 @@
 ---
 ref: 1
+ref_dc: 1
 title: "3GPP NR V2X Mode 2: Overview, Models and System-Level Evaluation"
 authors: "Ali, Lagén, Giupponi, Rouil"
 year: 2021
@@ -8,7 +9,7 @@ doi: "10.1109/ACCESS.2021.3090855"
 url: "https://doi.org/10.1109/ACCESS.2021.3090855"
 citekey: "ali3GPPNRV2X2021"
 zotero: "zotero://select/items/@ali3GPPNRV2X2021"
-group: "02_MoPhong_DanhGiaHieuNang"
+group: "02_Simulation_Evaluation"
 type: "paper"
 status: "to-read"
 priority: "high"
@@ -33,7 +34,7 @@ chapter: []
 # [01] 3GPP NR V2X Mode 2: Overview, Models and System-Level Evaluation
 
 > Ali, Lagén, Giupponi, Rouil (2021). *IEEE Access*. [DOI](https://doi.org/10.1109/ACCESS.2021.3090855)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/02_MoPhong_DanhGiaHieuNang/01_Ali_2021_NR-V2X-Mode2-Overview.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/02_Simulation_Evaluation/01_Ali_2021_NR-V2X-Mode2-Overview.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

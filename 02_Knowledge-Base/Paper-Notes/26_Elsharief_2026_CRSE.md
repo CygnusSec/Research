@@ -8,7 +8,7 @@ doi: "10.1109/OJITS.2026.3671296"
 url: "https://doi.org/10.1109/OJITS.2026.3671296"
 citekey: "elshariefCooperativeResourceStatus2026"
 zotero: "zotero://select/items/@elshariefCooperativeResourceStatus2026"
-group: "05_CaiTien_CapPhatTaiNguyen"
+group: "05_ResourceAllocation_Improvements"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +33,7 @@ chapter: []
 # [26] Cooperative Resource Status Exchange for Reliable Vehicular Sidelink Broadcasts
 
 > Elsharief, Sabuj, Kwon, Jo (2026). *IEEE Open Journal of Intelligent Transportation Systems*. [DOI](https://doi.org/10.1109/OJITS.2026.3671296)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/05_CaiTien_CapPhatTaiNguyen/26_Elsharief_2026_CRSE.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/05_ResourceAllocation_Improvements/26_Elsharief_2026_CRSE.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu

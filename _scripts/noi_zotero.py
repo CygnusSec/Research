@@ -8,7 +8,7 @@ Chuẩn bị:
   2. Zotero: File -> Export Library... -> Format: "Better BibTeX" -> lưu thành zotero.bib
      (đặt cạnh script này).
 
-Cách chạy (đứng ở thư mục chứa Research/, tức thư mục vault DylanTran_Work):
+Cách chạy (ở thư mục gốc vault Research/):
     python3 noi_zotero.py zotero.bib
 
 Ghép theo DOI trước, sau đó theo tiêu đề. Chỉ điền vào ô đang trống -> không ghi đè gì bạn đã sửa.
@@ -20,7 +20,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-NOTES = Path("Research/02_Knowledge-Base/Paper-Notes")
+NOTES = (Path(__file__).resolve().parent.parent / "02_Knowledge-Base/Paper-Notes")
 
 
 def norm(s):
@@ -68,7 +68,7 @@ def main():
         print(f"Không thấy file {bib}")
         return
     if not NOTES.is_dir():
-        print(f"Không thấy thư mục {NOTES.resolve()} - hãy chạy ở thư mục chứa Research/")
+        print(f"Không thấy thư mục {NOTES.resolve()} - kiểm tra cấu trúc thư mục Research/")
         return
 
     entries = parse_bib(bib.read_text(encoding="utf-8"))

@@ -1,5 +1,6 @@
 ---
 ref: 10
+ref_dc: 10
 title: "Link Level Analysis of NR V2X Sidelink Communications"
 authors: "Lusvarghi, Coll-Perales, Gozalvez, Merani"
 year: 2024
@@ -8,7 +9,7 @@ doi: "10.1109/JIOT.2024.3402551"
 url: "https://doi.org/10.1109/JIOT.2024.3402551"
 citekey: "lusvarghiLinkLevelAnalysis2024"
 zotero: "zotero://select/items/@lusvarghiLinkLevelAnalysis2024"
-group: "02_MoPhong_DanhGiaHieuNang"
+group: "02_Simulation_Evaluation"
 type: "paper"
 status: "to-read"
 priority: "medium"
@@ -33,7 +34,7 @@ chapter: []
 # [10] Link Level Analysis of NR V2X Sidelink Communications
 
 > Lusvarghi, Coll-Perales, Gozalvez, Merani (2024). *IEEE Internet of Things Journal*. [DOI](https://doi.org/10.1109/JIOT.2024.3402551)
-> 📄 [[00_Inbox/NR-V2X_41TaiLieu/02_MoPhong_DanhGiaHieuNang/10_Lusvarghi_2024_Link-Level-Sidelink.pdf|Mở file]]
+> 📄 [[00_Inbox/NR-V2X_41Papers/02_Simulation_Evaluation/10_Lusvarghi_2024_Link-Level-Sidelink.pdf|Mở file]]
 
 
 ## 1. Vấn đề nghiên cứu
